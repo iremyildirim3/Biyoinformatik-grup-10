@@ -20,7 +20,7 @@ Her üyenin ayrıntılı görevi, girdi ve teslim dosyaları: [GOREVLER.md](GORE
 
 | Tarih | Aşama | Durum |
 |---|---|---|
-| 06.12.2026 | Ara kontrol | Ham veri indirildi ve belgelendi, temizleme bitti, filtre akış tablosu, veri sözlüğü ve ilk grafikler hazır ([ilerleme notu](belgeler/ilerleme_notu.md)) |
+| 06.12.2026 | Ara kontrol | Ham veri indirildi ve belgelendi, temizleme bitti, filtre akış tablosu, veri sözlüğü ve ilk grafikler hazır ([ilerleme notu](belgeler/ilerleme_notu.md), [ham veri belgesi](belgeler/ham_veri_belgesi.md)) |
 | 18.12.2026 | Taslak sonuçlar | – |
 | 24.12.2026 | Teslim | – |
 
@@ -40,7 +40,7 @@ scripts/                  üyelerin analiz betikleri ve bağımsız kontrol beti
 results/hazirlik/         veri hazırlığı tabloları ve şekilleri
 results/uyeB/             kural tabanlı tarama sonuçları (Üye B)
 results/uyeC/             HMM parametreleri (Üye C)
-belgeler/                 ilerleme notu, filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/, belgeler/uyeC/)
+belgeler/                 ilerleme notu (md + pdf), ham veri belgesi (md + pdf), filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/, belgeler/uyeC/)
 toplantilar/              toplantı notları (YYYY-AA-GG.md)
 ```
 
