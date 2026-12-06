@@ -1,27 +1,33 @@
 # YZ günlüğü
 
-Ödev kuralı gereği yapay zekâ ile yapılan her oturum burada kısaca not edilir: amaç, istem, sonuç ve doğrulama yöntemi. Her üye kendi oturumlarını bu dosyanın sonuna ekler.
+Ödev kuralı gereği yapay zekâ ile yapılan her oturum burada kısaca not edilir: amaç, istem, sonuç ve doğrulama yöntemi. Her üye kendi oturumlarını bu dosyanın sonuna, aynı biçimde ekler.
 
 ## 2026-12-05 – Veri hazırlığı defteri (Üye A)
-- **Amaç:** chr21 için N maskeleme, bileşim özeti ve 5 bölgeye bölme kodunu yazmak.
-- **İstem:** Claude'dan ödev sayfasındaki veri hazırlama görevini yapan, Colab'da çalışan, Türkçe açıklamalı bir defter istendi.
-- **Sonuç:** `notebooks/UyeA_Veri_Hazirligi_1.ipynb`. Tüm sayılar ve şekiller bu defterin Colab'da çalıştırılmasıyla üretildi; YZ hiçbir sayı vermedi.
-- **Doğrulama:** (1) 16 bazlık elle sayılmış test dizisinde fonksiyonlar `assert` ile doğrulandı. (2) Bölgelerin uzunluk ve ACGT toplamlarının tüm kromozoma eşit olduğu kontrol edildi. (3) N blokları, bağımsız kontrol betiğiyle (`scripts/bagimsiz_kontrol.py`) düzenli ifadeyle yeniden bulundu ve BED dosyasıyla birebir aynı çıktı. (4) N bölgelerinin UCSC Genome Browser'daki "Gap" iziyle göz kontrolü: ______
+- **Amaç:** chr21 dizisini indirmek, N bölgelerini maskelemek, bileşimi özetlemek ve kromozomu 5 üyeye bölmek.
+- **İstem:** Claude'dan, ödev sayfasındaki veri hazırlığı görevini yapan, Colab'da çalışan, Türkçe açıklamalı bir defter istendi.
+- **Sonuç:** `notebooks/UyeA_Veri_Hazirligi_1.ipynb`, bölüm 1–10. Tüm sayılar ve şekiller defterin Colab'da çalıştırılmasıyla üretildi; YZ hiçbir sayıyı kendisi vermedi.
+- **Doğrulama:** (1) Fonksiyonlar, elle sayılmış 16 bazlık bir test dizisinde `assert` ile sınandı. (2) Bölgelerin uzunluk ve N dışı baz toplamlarının tüm kromozoma eşit olduğu kontrol edildi. (3) N blokları bağımsız kontrol betiğiyle yeniden bulundu ve BED dosyasıyla birebir aynı çıktı.
 
 ## 2026-12-05 – CpG adası bölümü (Üye A)
 - **Amaç:** UCSC `cpgIslandExt` tablosunu indirip chr21 adalarını BED'e çevirmek, üyelere dağıtmak ve özelliklerini çizmek.
-- **İstem:** Önce Colab'daki Gemini'den istendi; Gemini dosyayı bulamayınca uydurma 5 satırlık örnek tablo üretti. Bu kod tamamen silindi. Bölümün kodu Claude ile yeniden yazıldı.
-- **Sonuç:** 11. bölüm (11a–11g). Tüm sayılar ve şekiller defterin Colab'da çalıştırılmasıyla üretildi.
-- **Doğrulama:** (1) `length = chromEnd − chromStart`, koordinatların kromozom içinde olması ve adaların çakışmaması `assert` ile kontrol edildi. (2) Her adanın CpG ve GC sayısı kendi FASTA'mızdan yeniden hesaplandı; bizim sayımız adaların %100,0'inde UCSC'ninkine eşit ya da büyük. (3) Adalar UCSC ile karşılaştırıldı: UCSC API'sinden (api.genome.ucsc.edu, hg38 cpgIslandExt, chr21) alınan 446 adanın hepsi BED ve CSV dosyalarımızla koordinat, uzunluk, CpG/GC sayısı ve o/e değerlerinde birebir aynı çıktı. Üç ada Genome Browser'da ayrıca görsel olarak kontrol edildi: chr21:5.020.208–5.023.177 (bölge 1, CpG: 261, o/e 0,78), chr21:8.431.969–8.441.142 (en uzun ada, 9.174 bp, CpG: 1046) ve chr21:44.371.264–44.371.487 (bölge 5, CpG: 20). Tarayıcı 1 tabanlı gösterdiği için başlangıçlar BED'dekinden 1 fazladır.
+- **İstem:** Önce Colab'daki Gemini'den istendi. Gemini dosyayı bulamayınca uydurma 5 satırlık bir örnek tablo üretti; bu fark edildi ve kod tamamen silindi. Bölüm Claude ile gerçek UCSC verisi kullanılarak yeniden yazıldı.
+- **Sonuç:** Defterin 11. bölümü (11a–11e, 11g); chr21'de 446 ada, ada BED'leri ve Şekil 4–6.
+- **Doğrulama:** (1) Ada uzunluğunun `chromEnd − chromStart`'a eşit olduğu, koordinatların kromozom içinde kaldığı ve adaların çakışmadığı `assert` ile kontrol edildi. (2) Her adanın CpG sayısı kendi dizimizden yeniden sayıldı; adaların %76,5'inde UCSC ile aynı, tamamında UCSC'ninkine eşit ya da büyük çıktı (UCSC tekrarları maskeleyerek sayar). (3) 446 adanın tamamı UCSC REST API'sinden alınan kayıtlarla koordinat, uzunluk, CpG/GC sayısı ve o/e bakımından birebir aynı çıktı. (4) Üç ada Genome Browser'da gözle kontrol edildi: chr21:5.020.208–5.023.177, chr21:8.431.969–8.441.142 ve chr21:44.371.264–44.371.487 (tarayıcı 1 tabanlı gösterir).
 
-## 2026-12-06 – Bölge 1 QC, kayan pencere ve indirme kaydı
-- **Amaç:** Ödevdeki "her üye kendi bölgesinde QC ve kayan pencere yapar" maddesi; Colab yeniden indirmelerinde ilk indirme tarihinin korunması.
-- **İstem:** Claude'a bölge QC'si ve 200 bp / 50 bp kayan pencere hücresi (11f) yazdırıldı; indirme hücreleri ilk indirmenin tarihini ve MD5'ini sabit tutacak şekilde değiştirildi.
-- **Sonuç:** 291,575 pencere; QC tablosu, pencere tablosu ve Şekil 7–8. İndirme kayıtlarında ilk tarih korunuyor, yeniden indirme tarihi ayrıca yazılıyor.
-- **Doğrulama:** (1) Rastgele pencereler bileşim fonksiyonuyla yeniden hesaplanıp `assert` ile karşılaştırıldı. (2) Yeniden indirilen dosyaların MD5'i ilk indirmeyle karşılaştırıldı; ikisi de aynı. (3) Sentromer bölgesindeki düz desen literatürle (GRCh38 sentromer modelleri) karşılaştırıldı.
+## 2026-12-06 – Bölge 1 QC, kayan pencere ve indirme kaydı (Üye A)
+- **Amaç:** Ödevdeki "her üye kendi bölgesinde QC ve kayan pencere yapar" maddesi; Colab yeniden indirdiğinde ilk indirme tarihinin korunması.
+- **İstem:** Claude'dan bölge QC'si ve 200 bp pencere / 50 bp adımlı kayan pencere hücresi (11f) istendi; indirme hücrelerinin ilk indirmenin tarihini ve MD5'ini sabit tutması istendi.
+- **Sonuç:** 291.575 pencere; QC tablosu, pencere tablosu ve Şekil 7–8. İndirme kayıtlarında ilk tarih korunuyor, yeniden indirme tarihi ayrıca yazılıyor.
+- **Doğrulama:** (1) Rastgele pencereler bileşim fonksiyonuyla yeniden hesaplanıp `assert` ile karşılaştırıldı. (2) Yeniden indirilen iki dosyanın MD5'i ilk indirmeyle aynı çıktı. (3) 10,9–13,0 Mb arasındaki düz desen, GRCh38'deki modellenmiş sentromer dizisiyle ilgili literatürle karşılaştırıldı.
 
-## 2026-12-06 – Bağımsız kontrol (Üye A)
-- **Amaç:** Veri hazırlığının tüm çıktılarını defterin kodundan bağımsız olarak doğrulamak.
-- **İstem:** Claude'a, ham dosyalardan her şeyi farklı yöntemlerle (düz metin sayımı, düzenli ifadeler, döngüyle pencere hesabı) yeniden hesaplayıp zip'teki çıktılarla karşılaştıran bir betik yazdırıldı.
-- **Sonuç:** `scripts/bagimsiz_kontrol.py`; 45 kontrolün 44'ü ilk çalıştırmada geçti. Geçmeyen kontrol, veri sözlüğünde Şekil 1–3'ün eksik olmasıydı; sözlük düzeltildi.
-- **Doğrulama:** Betik ham dosyaların MD5'ini, N bloklarını, bileşimi, 16 dinükleotidi, 5 bölge FASTA'sını, 446 adayı, Bölge 1 QC'sini ve rastgele 2.000 pencereyi yeniden hesaplar.
+## 2026-12-06 – Bağımsız kontrol betiği (Üye A)
+- **Amaç:** Veri hazırlığının tüm çıktılarını defterin kodunu kullanmadan doğrulamak.
+- **İstem:** Claude'dan, ham dosyalardan her şeyi farklı yöntemlerle (düz metin sayımı, düzenli ifadeler, döngüyle pencere hesabı) yeniden hesaplayıp çıktılarla karşılaştıran bir betik istendi.
+- **Sonuç:** `scripts/bagimsiz_kontrol.py`. İlk çalıştırmada yalnızca bir kontrol geçmedi: veri sözlüğünde Şekil 1–3 eksikti; sözlük düzeltildi. Depodaki son halde 44 kontrolün 44'ü geçiyor.
+- **Doğrulama:** Betiğin bulduğu eksik veri sözlüğünde elle kontrol edilerek doğrulandı.
+
+## 2026-12-06 – GitHub deposu ve görev belgesi (Üye A)
+- **Amaç:** Ödevin istediği depo yapısını kurmak ve diğer üyelerin görevlerini tek belgede toplamak.
+- **İstem:** Claude'dan veri hazırlığı çıktılarını depoya yerleştirmesi, README, `GOREVLER.md` ve ilk toplantı notunu yazması istendi.
+- **Sonuç:** Depo yapısı, `README.md`, `GOREVLER.md`, `toplantilar/2026-11-21.md`.
+- **Doğrulama:** Rol dağılımı, toplantı tarihi ve kararları grup tarafından verildi; görev tanımları ödev sayfasıyla karşılaştırıldı. Kontrol betiği depo üzerinde çalıştırılarak tüm dosyaların tutarlı olduğu doğrulandı.
