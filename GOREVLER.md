@@ -1,6 +1,6 @@
-# Üye görevleri (B, C, D, E)
+# Üye görevleri
 
-Veri hazırlığı (Üye A, İrem Yıldırım) tamamlandı; aşağıdaki herkesin kullanacağı dosyalar `data/islenmis/` klasöründe hazır. Görevler ödev sayfasındaki rol tanımlarına göre yazılmıştır.
+Veri hazırlığı (Üye A, İrem Yıldırım) tamamlandı; herkesin kullanacağı dosyalar `data/islenmis/` klasöründe hazır. Görevler ödev sayfasındaki rol tanımlarına göre yazılmıştır.
 
 ## Herkesin ortak görevi
 
@@ -12,10 +12,23 @@ Veri hazırlığı (Üye A, İrem Yıldırım) tamamlandı; aşağıdaki herkesi
 
 | Üye | Bölge | Koordinat (chr21, 0 tabanlı) | UCSC adası | Bölge dosyaları |
 |---|---|---|---|---|
+| A – İrem Yıldırım | 1 | 0–14.578.925 | 105 | `chr21_bolge1_UyeA.fa.gz`, `chr21_cpgIslands_bolge1_UyeA.bed` |
 | B – Eylem Alkın | 2 | 14.578.925–22.596.649 | 8 | `chr21_bolge2_UyeB.fa.gz`, `chr21_cpgIslands_bolge2_UyeB.bed` |
 | C – Nida Koşmat | 3 | 22.596.649–30.614.373 | 19 | `chr21_bolge3_UyeC.fa.gz`, `chr21_cpgIslands_bolge3_UyeC.bed` |
 | D – Rumeysa Şimşek | 4 | 30.614.373–38.632.127 | 67 | `chr21_bolge4_UyeD.fa.gz`, `chr21_cpgIslands_bolge4_UyeD.bed` |
 | E – Seren Özkan | 5 | 38.632.127–46.709.983 | 247 | `chr21_bolge5_UyeE.fa.gz`, `chr21_cpgIslands_bolge5_UyeE.bed` |
+
+## Üye A – İrem Yıldırım: Veri hazırlığı (tamamlandı)
+
+**Görev:** chr21 dizisini ve UCSC CpG adası tablosunu indirip belgelemek, temizlemek, özetlemek ve kromozomu beş üyeye bölmek.
+
+1. hg38 chr21 dizisi ve UCSC `cpgIslandExt` tablosu indirildi; kaynak, sürüm, indirme tarihi ve MD5 kaydedildi.
+2. N bölgeleri bulunup BED'e yazıldı; kromozomun baz bileşimi, GC oranı ve CpG o/e değeri özetlendi.
+3. Kromozom, N dışı baz sayısı eşit olacak şekilde 5 bölgeye bölündü; her üyeye bölge FASTA'sı ve ada BED'i hazırlandı.
+4. Bölge 1'de QC ve 200 bp pencere / 50 bp adımlı kayan pencere analizi yapıldı.
+5. Tüm çıktılar bağımsız kontrol betiğiyle doğrulandı.
+
+**Teslim:** `notebooks/UyeA_Veri_Hazirligi_1.ipynb`, `data/islenmis/`, `results/hazirlik/`, `VERI_SOZLUGU.md`, `belgeler/filtre_akis_tablosu.md`, `scripts/bagimsiz_kontrol.py`
 
 ## Üye B – Eylem Alkın: Kural tabanlı tarama
 
