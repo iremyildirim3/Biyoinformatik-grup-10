@@ -39,7 +39,8 @@ notebooks/                Colab defterleri
 scripts/                  üyelerin analiz betikleri ve bağımsız kontrol betiği
 results/hazirlik/         veri hazırlığı tabloları ve şekilleri
 results/uyeB/             kural tabanlı tarama sonuçları (Üye B)
-belgeler/                 ilerleme notu, filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/)
+results/uyeC/             HMM parametreleri (Üye C)
+belgeler/                 ilerleme notu, filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/, belgeler/uyeC/)
 toplantilar/              toplantı notları (YYYY-AA-GG.md)
 ```
 

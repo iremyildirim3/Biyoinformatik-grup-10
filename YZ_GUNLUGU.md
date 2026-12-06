@@ -51,3 +51,23 @@
 - **Doğrulama:** Düzeltilmiş betik depodaki dosyalarla çalıştırıldı; BED ve CSV çıktıları ilk sürümle birebir aynı çıktı. UCSC örtüşmesi ve tekrar oranı ayrı bir betikle yeniden hesaplanıp aynı bulundu.
 
 **Not:** Yapay zekâ yalnızca kod iskeleti, hata ayıklama ve kontrol için kullanıldı. Tüm sayılar çalıştırılan Python kodundan alındı.
+
+## 2026-12-06 – HMM geçiş ve yayılım sayımı (Üye C)
+- **Amaç:** HMM parametrelerini UCSC adalarından sayımla tahmin etmek.
+- **İstem:** "UCSC adalarını ADA etiketi kabul edip chr21 bölge3 dizisinde başlangıç, geçiş ve emisyon (basit + dinükleotit) olasılıklarını sayımla tahmin et. Pseudocount=1 kullan. JSON ve CSV yaz."
+- **Sonuç:** Bölge 3 için parametreler; P(G|C, ADA) ≈ 0,27, P(G|C, DISI) ≈ 0,038.
+- **Doğrulama:** ADA baz sayısı UCSC ada uzunluklarının toplamıyla eşleşti; ada giriş sayısı ada sayısına (19) eşit çıktı.
+
+## 2026-12-06 – Viterbi için JSON biçimi (Üye C)
+- **Amaç:** Parametreleri Üye D'nin Viterbi kodunun doğrudan okuyacağı biçimde yazmak.
+- **İstem:** "Parametreleri Üye D'nin Viterbi kodunun doğrudan okuyacağı iç içe dict formatında yaz."
+- **Sonuç:** `hmm_parametreleri.json`.
+- **Doğrulama:** Anahtarlar (start_probs, transition_probs, emission_*) tutarlı.
+
+## 2026-12-06 – Paketin kontrolü ve tüm kromozoma genişletilmesi (Üye A, Üye C için)
+- **Amaç:** Üye C paketinin depoya girmeden önce kontrolü.
+- **İstem:** Üye A, Claude'dan paketi kontrol edip eksikleri düzeltmesini istedi.
+- **Sonuç:** Görev tanımı tüm kromozomu istediği için betik tüm chr21'de, N bazlarını dışlayarak çalışacak şekilde değiştirildi; bütün çıktıları (ham sayımlar, sürümler dahil) betiğin üretmesi sağlandı; Biopython bağımlılığı kaldırıldı; pseudocount gerekçesi ve Bölge 3 / tüm kromozom karşılaştırması eklendi.
+- **Doğrulama:** Yeni betik Bölge 3'e uygulandığında ilk sürümün sayıları birebir elde edildi. ADA baz sayısı 446 adanın uzunluk toplamına eşit; tüm olasılık satırlarının toplamı 1. Tüm kromozom değerleri ayrı bir betikle yeniden hesaplanıp aynı bulundu.
+
+**Not:** Yapay zekâ kod iskeleti ve kontrol için kullanıldı. Tüm sayılar çalıştırılan koddan alındı.

@@ -1,0 +1,29 @@
+{
+  "bolge": "bolge3_UyeC",
+  "koordinat": "chr21:22596649-30614373",
+  "ada_sayisi": 19,
+  "DISI_to_ADA": {
+    "bolge": 2.499007269362246e-06,
+    "tum_kromozom": 1.124808839115245e-05
+  },
+  "ADA_to_DISI": {
+    "bolge": 0.001374664925424428,
+    "tum_kromozom": 0.0012826914137153286
+  },
+  "P_G_given_C_DISI": {
+    "bolge": 0.03789281670905184,
+    "tum_kromozom": 0.05288266082533528
+  },
+  "P_G_given_C_ADA": {
+    "bolge": 0.2730177751148392,
+    "tum_kromozom": 0.2937932614422935
+  },
+  "GC_DISI": {
+    "bolge": 0.3691807045223643,
+    "tum_kromozom": 0.4068816920846704
+  },
+  "GC_ADA": {
+    "bolge": 0.6679953267816645,
+    "tum_kromozom": 0.694698239250706
+  }
+}

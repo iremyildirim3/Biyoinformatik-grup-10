@@ -1,0 +1,32 @@
+{
+  "uye": "Nida Koşmat (UyeC)",
+  "rol": "HMM parametreleri (geçiş + yayılım)",
+  "kapsam": "tüm chr21 (hg38); N bazları ve N'ye komşu geçişler sayılmadı",
+  "n_ucsc_islands": 446,
+  "n_ada_bases": 348484,
+  "ada_fraction_pct": 0.8693,
+  "pseudocount": 1.0,
+  "start_probs": {
+    "DISI": 0.9913071342613656,
+    "ADA": 0.008692865738634412
+  },
+  "transition_probs": {
+    "DISI": {
+      "DISI": 0.9999887519116089,
+      "ADA": 1.124808839115245e-05
+    },
+    "ADA": {
+      "DISI": 0.0012826914137153286,
+      "ADA": 0.9987173085862847
+    }
+  },
+  "emission_simple_GC": {
+    "DISI": 0.4068816920846704,
+    "ADA": 0.694698239250706
+  },
+  "P_G_given_C": {
+    "DISI": 0.05288266082533528,
+    "ADA": 0.2937932614422935
+  },
+  "tarih": "2026-12-06 16:53"
+}
