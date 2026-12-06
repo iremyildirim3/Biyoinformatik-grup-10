@@ -36,9 +36,10 @@ YZ_GUNLUGU.md             yapay zekâ oturumlarının kaydı
 data/ham/                 indirildiği haliyle ham veri (değiştirilmez) ve indirme kayıtları
 data/islenmis/            N maskesi, 5 bölge (BED + FASTA), CpG adası BED'leri
 notebooks/                Colab defterleri
-scripts/                  yardımcı betikler (bağımsız kontrol)
+scripts/                  üyelerin analiz betikleri ve bağımsız kontrol betiği
 results/hazirlik/         veri hazırlığı tabloları ve şekilleri
-belgeler/                 ilerleme notu, filtre akış tablosu
+results/uyeB/             kural tabanlı tarama sonuçları (Üye B)
+belgeler/                 ilerleme notu, filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/)
 toplantilar/              toplantı notları (YYYY-AA-GG.md)
 ```
 

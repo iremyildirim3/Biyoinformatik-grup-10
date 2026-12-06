@@ -2,38 +2,34 @@
 
 **Grup 10 · MBG403 Biyoinformatik · Üye B: Eylem Alkın · Ara kontrol 06.12.2026**
 
-## İçerik
+## Depodaki dosyalar
 
 ```
-UyeB_paket/
+scripts/kural_tabanli_tarama_uyeB.py   ← results/uyeB/ içindeki her dosyayı bu betik üretir
+results/uyeB/
+├── kural_adalari_bolge2.bed
+├── kural_adalari_bolge2.csv
+├── ucsc_karsilastirma.json
+├── pencere_istatistik.csv
+├── sekil_kayan_pencere_ucsc_cevresi.png
+├── sekil_ada_uzunluk_dagilimi.png
+├── ozet.json
+└── yazilim_surumleri.json
+belgeler/uyeB/
 ├── README_UyeB.md
-├── belgeler_uyeB/
-│   ├── ilerleme_notu_uyeB.md          ← ara kontrol ilerleme notu
-│   ├── YZ_GUNLUGU_ekleme_uyeB.md      ← depodaki YZ_GUNLUGU.md'nin sonuna eklenecek
-│   ├── VERI_SOZLUGU_uyeB.md
-│   └── filtre_akis_kural.md
-├── betikler/
-│   └── kural_tabanli_tarama_uyeB.py   ← results/uyeB/ içindeki her dosyayı bu betik üretir
-├── results/uyeB/
-│   ├── kural_adalari_bolge2.bed
-│   ├── kural_adalari_bolge2.csv
-│   ├── ucsc_karsilastirma.json
-│   ├── pencere_istatistik.csv
-│   ├── sekil_kayan_pencere_ucsc_cevresi.png
-│   ├── sekil_ada_uzunluk_dagilimi.png
-│   ├── ozet.json
-│   └── yazilim_surumleri.json
-└── data_ornek/
-    ├── chr21_cpgIslands_bolge2_UyeB.bed
-    └── chr21_bolgeler_5.bed
+├── ilerleme_notu_uyeB.md              ← ara kontrol ilerleme notu
+├── VERI_SOZLUGU_uyeB.md
+└── filtre_akis_kural.md
 ```
+
+YZ kayıtları depo kökündeki `YZ_GUNLUGU.md` dosyasındadır.
 
 ## Nasıl çalıştırılır
 
 Betik grubun depo kök klasöründen çalıştırılır; girdiler depodaki `data/` klasöründen okunur:
 
 ```bash
-python betikler/kural_tabanli_tarama_uyeB.py
+python scripts/kural_tabanli_tarama_uyeB.py
 ```
 
 Varsayılan girdiler:

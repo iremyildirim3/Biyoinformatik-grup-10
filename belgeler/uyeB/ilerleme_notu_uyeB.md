@@ -12,7 +12,7 @@
    - Aday (GC > %50 **ve** o/e > 0,6): **1.358**
 3. **Birleştirme:** Örtüşen/ardışık aday pencereler birleştirildi → 420 bölge.
 4. **Uzunluk filtresi:** ≥ 200 bp olanlar tutuldu → **420 kural tabanlı ada**.
-5. **Çıktılar** (hepsi `betikler/kural_tabanli_tarama_uyeB.py` ile üretilir):
+5. **Çıktılar** (hepsi `scripts/kural_tabanli_tarama_uyeB.py` ile üretilir):
    - `results/uyeB/kural_adalari_bolge2.bed` (chrom, start, end, name, score)
    - `results/uyeB/kural_adalari_bolge2.csv` (ek: uzunluk, GC, o/e, CpG sayısı)
    - `results/uyeB/ucsc_karsilastirma.json` (UCSC ile örtüşme ve tekrar oranı)

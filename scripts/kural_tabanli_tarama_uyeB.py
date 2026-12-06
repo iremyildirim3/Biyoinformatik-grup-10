@@ -12,7 +12,7 @@ Girdi: data/islenmis/chr21_bolge2_UyeB.fa.gz          (bölge dizisi, büyük ha
        pencere_istatistik.csv, yazilim_surumleri.json
 
 Çalıştırma (depo kök klasöründen):
-    python betikler/kural_tabanli_tarama_uyeB.py
+    python scripts/kural_tabanli_tarama_uyeB.py
 """
 
 import argparse
