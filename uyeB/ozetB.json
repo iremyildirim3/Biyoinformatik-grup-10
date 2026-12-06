@@ -1,0 +1,28 @@
+{
+  "uye": "UyeB",
+  "rol": "Kural tabanlı tarama",
+  "bolge": "bolge2_UyeB",
+  "koordinat": "chr21:14578925-22596649",
+  "dizi_uzunlugu": 8017724,
+  "pencere": {
+    "boyut": 200,
+    "adim": 50
+  },
+  "esikler": {
+    "GC_yuzde": 50.0,
+    "oe": 0.6,
+    "min_uzunluk": 200
+  },
+  "sonuclar": {
+    "pencere_sayisi": 160351,
+    "aday_pencere": 1358,
+    "birlesik_ada": 420,
+    "final_ada_ge200": 420,
+    "ucsc_ada": 8,
+    "median_uzunluk": 300.0,
+    "max_uzunluk": 1900,
+    "mean_gc": 53.74,
+    "mean_oe": 0.713
+  },
+  "tarih": "2026-12-06 14:32"
+}
