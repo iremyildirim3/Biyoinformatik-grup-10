@@ -10,9 +10,9 @@ MBG403 Biyoinformatik · 2026–2027 Güz · Sivas Cumhuriyet Üniversitesi · *
 |---|---|---|---|
 | A | İrem Yıldırım | Veri hazırlığı | chr21 bileşim özeti, veri sözlüğü, filtre akış tablosu |
 | B | Eylem Alkın | Kural tabanlı tarama | Kural tabanlı ada listesi (BED), kayan pencere grafikleri |
-| C | _(doldurulacak)_ | HMM parametreleri | Parametre tablosu ve tahminin gerekçesi |
-| D | _(doldurulacak)_ | Viterbi | HMM ada listesi (BED), çalışma süresi notu |
-| E | _(doldurulacak)_ | Değerlendirme ve bağlam | Değerlendirme tablosu, TSS–ada örtüşmesi, UCSC ekran görüntüsü |
+| C | Nida Koşmat | HMM parametreleri | Parametre tablosu ve tahminin gerekçesi |
+| D | Rumeysa Şimşek | Viterbi | HMM ada listesi (BED), çalışma süresi notu |
+| E | Seren Özkan | Değerlendirme ve bağlam | Değerlendirme tablosu, TSS–ada örtüşmesi, UCSC ekran görüntüsü |
 
 Grup üyeleri: Nida Koşmat, Seren Özkan, Rumeysa Şimşek, Eylem Alkın, İrem Yıldırım.
 
@@ -61,11 +61,11 @@ Tüm koordinatlar 0 tabanlı ve yarı açıktır (`[start, end)`), BED standard�
 
 | Bölge | Üye | Koordinat | GC (%) | CpG o/e | UCSC adası |
 |---|---|---|---|---|---|
-| 1 | A | 0–14.578.925 | 40,67 | 0,327 | 105 |
-| 2 | B | 14.578.925–22.596.649 | 36,05 | 0,207 | 8 |
-| 3 | C | 22.596.649–30.614.373 | 36,97 | 0,210 | 19 |
-| 4 | D | 30.614.373–38.632.127 | 42,97 | 0,256 | 67 |
-| 5 | E | 38.632.127–46.709.983 | 48,02 | 0,319 | 247 |
+| 1 | A (İrem) | 0–14.578.925 | 40,67 | 0,327 | 105 |
+| 2 | B (Eylem) | 14.578.925–22.596.649 | 36,05 | 0,207 | 8 |
+| 3 | C (Nida) | 22.596.649–30.614.373 | 36,97 | 0,210 | 19 |
+| 4 | D (Rumeysa) | 30.614.373–38.632.127 | 42,97 | 0,256 | 67 |
+| 5 | E (Seren) | 38.632.127–46.709.983 | 48,02 | 0,319 | 247 |
 
 Her bölge yaklaşık 8,02 Mb analiz edilebilir baz içerir. Her üye kendi bölgesinin dosyalarını kullanır:
 
