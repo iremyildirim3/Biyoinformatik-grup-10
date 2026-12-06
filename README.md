@@ -4,6 +4,20 @@ MBG403 Biyoinformatik · 2026–2027 Güz · Sivas Cumhuriyet Üniversitesi · *
 
 İnsan 21. kromozomunda (hg38) CpG adalarını iki yolla buluyoruz: Gardiner-Garden ve Frommer ölçütlerini kayan pencereyle uygulayan kural tabanlı bir tarama ve iki durumlu (ada / ada dışı) bir gizli Markov modeli. Sonuçlar UCSC `cpgIslandExt` iziyle karşılaştırılacak ve adaların TSS'lerle ilişkisi incelenecek.
 
+## Ara kontrol (06.12.2026)
+
+| İstenen | Dosya |
+|---|---|
+| Bir sayfalık ilerleme notu | [ilerleme_notu.pdf](belgeler/ilerleme_notu.pdf) · [ilerleme_notu.md](belgeler/ilerleme_notu.md) |
+| Ham verinin indirilip belgelenmesi | [ham_veri_belgesi.pdf](belgeler/ham_veri_belgesi.pdf) · [ham_veri_belgesi.md](belgeler/ham_veri_belgesi.md) · [indirme kaydı (dizi)](data/ham/INDIRME_BILGISI.json) · [indirme kaydı (CpG tablosu)](data/ham/CPG_INDIRME_BILGISI.json) |
+| Temizleme | [veri hazırlığı defteri](notebooks/UyeA_Veri_Hazirligi_1.ipynb) · [işlenmiş veri](data/islenmis/) |
+| Filtre akış tablosu | [filtre_akis_tablosu.md](belgeler/filtre_akis_tablosu.md) · [csv](results/hazirlik/filtre_akis_tablosu.csv) |
+| Veri sözlüğü | [VERI_SOZLUGU.md](VERI_SOZLUGU.md) |
+| İlk grafikler | [Şekil 1](results/hazirlik/sekil1_chr21_genel_iz.png) · [Şekil 2](results/hazirlik/sekil2_bolge_bilesimi.png) · [Şekil 3](results/hazirlik/sekil3_dinukleotit_oe.png) · [Şekil 4](results/hazirlik/sekil4_cpg_ada_dagilimlari.png) · [Şekil 5](results/hazirlik/sekil5_cpg_ada_konumlari.png) · [Şekil 6](results/hazirlik/sekil6_bolge_cpg_yogunlugu.png) · [Şekil 7](results/hazirlik/sekil7_bolge1_UyeA_kayan_pencere.png) · [Şekil 8](results/hazirlik/sekil8_bolge1_UyeA_bilinen_adalar.png) · [tüm şekiller](results/hazirlik/) |
+| Toplantı notları | [21.11](toplantilar/2026-11-21.md) · [05.12](toplantilar/2026-12-05.md) · [06.12](toplantilar/2026-12-06.md) |
+| YZ günlüğü | [YZ_GUNLUGU.md](YZ_GUNLUGU.md) |
+| Üyelerin ilk sonuçları | [Üye B – kural tabanlı tarama](belgeler/uyeB/README_UyeB.md) · [Üye C – HMM parametreleri](belgeler/uyeC/README_UyeC.md) |
+
 ## Üyeler ve roller
 
 | Üye | Ad soyad | Rol | Teslim |
