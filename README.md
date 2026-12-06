@@ -16,7 +16,6 @@ MBG403 Biyoinformatik · 2026–2027 Güz · Sivas Cumhuriyet Üniversitesi · *
 | İlk grafikler | [Şekil 1](results/hazirlik/sekil1_chr21_genel_iz.png) · [Şekil 2](results/hazirlik/sekil2_bolge_bilesimi.png) · [Şekil 3](results/hazirlik/sekil3_dinukleotit_oe.png) · [Şekil 4](results/hazirlik/sekil4_cpg_ada_dagilimlari.png) · [Şekil 5](results/hazirlik/sekil5_cpg_ada_konumlari.png) · [Şekil 6](results/hazirlik/sekil6_bolge_cpg_yogunlugu.png) · [Şekil 7](results/hazirlik/sekil7_bolge1_UyeA_kayan_pencere.png) · [Şekil 8](results/hazirlik/sekil8_bolge1_UyeA_bilinen_adalar.png) · [tüm şekiller](results/hazirlik/) |
 | Toplantı notları | [21.11](toplantilar/2026-11-21.md) · [05.12](toplantilar/2026-12-05.md) · [06.12](toplantilar/2026-12-06.md) |
 | YZ günlüğü | [YZ_GUNLUGU.md](YZ_GUNLUGU.md) |
-| Üyelerin ilk sonuçları | [Üye B – kural tabanlı tarama](belgeler/uyeB/README_UyeB.md) · [Üye C – HMM parametreleri](belgeler/uyeC/README_UyeC.md) |
 
 ## Üyeler ve roller
 
