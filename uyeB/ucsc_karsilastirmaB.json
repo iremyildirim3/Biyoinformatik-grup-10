@@ -1,0 +1,15 @@
+{
+  "ucsc_ada": 8,
+  "kural_ada": 420,
+  "ucsc_yakalanan_ada": 8,
+  "ucsc_ile_ortusen_kural_adasi": 7,
+  "kesisim_bp": 7938,
+  "kural_bp": 133900,
+  "ucsc_bp": 7956,
+  "baz_duyarlilik": 0.9977,
+  "baz_kesinlik": 0.0593,
+  "jaccard": 0.0593,
+  "bolgede_tekrar_orani": 0.4963,
+  "ada_bazlarinda_tekrar_orani": 0.8314,
+  "cogunlugu_tekrar_olan_ada": 399
+}
