@@ -30,7 +30,7 @@ Her üyenin ayrıntılı görevi, girdi ve teslim dosyaları: [GOREVLER.md](GORE
 
 ```
 README.md                 bu dosya
-GOREVLER.md               B, C, D, E üyelerinin görevleri
+GOREVLER.md               üyelerin görevleri, girdi ve teslim dosyaları
 VERI_SOZLUGU.md           her dosyanın kaynağı, sütunları ve koordinat sistemi
 YZ_GUNLUGU.md             yapay zekâ oturumlarının kaydı
 data/ham/                 indirildiği haliyle ham veri (değiştirilmez) ve indirme kayıtları

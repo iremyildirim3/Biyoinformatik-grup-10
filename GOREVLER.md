@@ -8,7 +8,7 @@ Veri hazırlığı (Üye A, İrem Yıldırım) tamamlandı; herkesin kullanacağ
 - **En az bir başka üyenin kodunu incele** ve notunu `toplantilar/` klasörüne ya da GitHub yorumu olarak bırak.
 - **YZ kullandıysan** her oturumu `YZ_GUNLUGU.md` dosyasının sonuna ekle: amaç, istem, sonuç, doğrulama.
 - **Kendi işini kendi hesabından yükle**; işbirliği notu depodaki katkı geçmişine bakar.
-- Tüm BED dosyaları: `chrom, start, end, name, score`; 0 tabanlı, yarı açık. Bölge FASTA'sındaki konumlara bölgenin başlangıcı eklenerek genom koordinatına geçilir.
+- Üyelerin üreteceği BED dosyaları: `chrom, start, end, name, score`; 0 tabanlı, yarı açık. Hazır UCSC ada BED'leri (`chr21_cpgIslands*.bed`) 4 sütunludur (`score` yok). Bölge FASTA'sındaki konumlara bölgenin başlangıcı eklenerek genom koordinatına geçilir.
 
 | Üye | Bölge | Koordinat (chr21, 0 tabanlı) | UCSC adası | Bölge dosyaları |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ Veri hazırlığı (Üye A, İrem Yıldırım) tamamlandı; herkesin kullanacağ
 
 **Girdi:** `data/ham/chr21.fa.gz`, `data/islenmis/chr21_N_bolgeleri.bed`, `data/islenmis/chr21_cpgIslands.bed`
 **Teslim:** `results/kural_tabanli_adalar.bed`, kayan pencere grafikleri
-**Not:** UCSC adaları tekrarları maskelenmiş diziden hesaplanır; dizideki küçük harfler tekrarlardır. Taramayı hem maskesiz dizide hem de küçük harfler N yapılmış dizide çalıştırıp ikisini karşılaştırmak, ödevin "UCSC izi mutlak doğru mu?" sorusu için iyi bir bulgu olur. 10,9–13,0 Mb arası modellenmiş sentromer dizisidir; buradaki adayları ayrı göster.
+**Not:** UCSC adaları tekrarları maskelenmiş diziden hesaplanır; ham dizideki (`data/ham/chr21.fa.gz`) küçük harfler tekrarlardır. Bölge FASTA'ları büyük harfe çevrildiği için tekrar bilgisi yalnızca ham dizide vardır. Taramayı hem maskesiz dizide hem de küçük harfler N yapılmış dizide çalıştırıp ikisini karşılaştırmak, ödevin "UCSC izi mutlak doğru mu?" sorusu için iyi bir bulgu olur. 10,9–13,0 Mb arası modellenmiş sentromer dizisidir; buradaki adayları ayrı göster.
 
 ## Üye C – Nida Koşmat: HMM parametreleri
 
