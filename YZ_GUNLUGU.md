@@ -25,9 +25,3 @@
 - **İstem:** Claude'a, ham dosyalardan her şeyi farklı yöntemlerle (düz metin sayımı, düzenli ifadeler, döngüyle pencere hesabı) yeniden hesaplayıp zip'teki çıktılarla karşılaştıran bir betik yazdırıldı.
 - **Sonuç:** `scripts/bagimsiz_kontrol.py`; 45 kontrolün 44'ü ilk çalıştırmada geçti. Geçmeyen kontrol, veri sözlüğünde Şekil 1–3'ün eksik olmasıydı; sözlük düzeltildi.
 - **Doğrulama:** Betik ham dosyaların MD5'ini, N bloklarını, bileşimi, 16 dinükleotidi, 5 bölge FASTA'sını, 446 adayı, Bölge 1 QC'sini ve rastgele 2.000 pencereyi yeniden hesaplar.
-
-## 2026-12-05/06 – Rapor taslağı ve belgeler (Üye A)
-- **Amaç:** Rapor taslağı (özet, giriş, yöntem, bulgular, tartışma), ara kontrol ilerleme notu, ham veri belgesi ve sunum için defter açıklaması.
-- **İstem:** Claude'dan ödev sayfasına uygun bilimsel bir taslak istendi.
-- **Sonuç:** Claude Docs belgeleri. Rapordaki sayılar defterin çıktılarından alındı.
-- **Doğrulama:** Kaynakçadaki künyelerin çoğu PubMed/PMC ya da yayıncı sayfalarından kontrol edildi; † işaretli olanlar teslimden önce grup tarafından açılıp kontrol edilmeli. Ödev kuralı gereği YZ'nin ürettiği kaynakça doğrudan kullanılmaz: her künye orijinal kaynağından doğrulanmalıdır.
