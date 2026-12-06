@@ -40,9 +40,10 @@ nblok = [(m.start(), m.end()) for m in re.finditer(r"N+", S)]
 kontrol("N blok sayısı 52", len(nblok) == 52, str(len(nblok)))
 nbed = pd.read_csv(f"{K}/data/islenmis/chr21_N_bolgeleri.bed", sep="\t", header=None)
 kontrol("N BED regex ile aynı", list(zip(nbed[1], nbed[2])) == nblok)
-acik = pd.read_csv(f"{K}/data/islenmis/chr21_N_disi_bolgeler.bed", sep="\t", header=None)
-acik_bekle = [(m.start(), m.end()) for m in re.finditer(r"[ACGT]+", S)]
-kontrol("N dışı BED regex ile aynı", list(zip(acik[1], acik[2])) == acik_bekle)
+if os.path.exists(f"{K}/data/islenmis/chr21_N_disi_bolgeler.bed"):
+    acik = pd.read_csv(f"{K}/data/islenmis/chr21_N_disi_bolgeler.bed", sep="\t", header=None)
+    acik_bekle = [(m.start(), m.end()) for m in re.finditer(r"[ACGT]+", S)]
+    kontrol("N dışı BED regex ile aynı", list(zip(acik[1], acik[2])) == acik_bekle)
 kontrol("En uzun N bloğu 0–5.010.000", max(nblok, key=lambda x: x[1]-x[0]) == (0, 5010000))
 
 # ---------- 3. Bileşim ----------

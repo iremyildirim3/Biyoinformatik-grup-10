@@ -14,8 +14,6 @@ MBG403 Biyoinformatik · 2026–2027 Güz · Sivas Cumhuriyet Üniversitesi · *
 | D | Rumeysa Şimşek | Viterbi | HMM ada listesi (BED), çalışma süresi notu |
 | E | Seren Özkan | Değerlendirme ve bağlam | Değerlendirme tablosu, TSS–ada örtüşmesi, UCSC ekran görüntüsü |
 
-Grup üyeleri: Nida Koşmat, Seren Özkan, Rumeysa Şimşek, Eylem Alkın, İrem Yıldırım.
-
 Her üyenin ayrıntılı görevi, girdi ve teslim dosyaları: [GOREVLER.md](GOREVLER.md)
 
 ## Durum
@@ -41,7 +39,7 @@ notebooks/                Colab defterleri
 scripts/                  yardımcı betikler (bağımsız kontrol)
 results/hazirlik/         veri hazırlığı tabloları ve şekilleri
 belgeler/                 ilerleme notu, filtre akış tablosu
-toplantilar/              toplantı notları
+toplantilar/              toplantı notları (YYYY-AA-GG.md)
 ```
 
 ## Veri kaynakları

@@ -1,7 +1,7 @@
 ## Veri hazırlığı (ara kontrol)
 
 **Yapılanlar**
-- UCSC hg38 `chr21.fa.gz` indirildi (2026-12-05 18:35, MD5 `184df2bd9b812b6e6b6da16c6021369e`); ham dosya salt okunur saklanıyor.
+- UCSC hg38 `chr21.fa.gz` indirildi (2026-12-05 18:35 UTC, MD5 `184df2bd9b812b6e6b6da16c6021369e`); ham dosya salt okunur saklanıyor.
 - Dizi uzunluğu 46.709.983 bp. 52 N koşusu toplam 6.621.364 bp (%14,18) maskelendi; en uzunu 0–5.010.000 arasında 5.010.000 bp.
 - Analiz edilebilir baz: 40.088.619. GC oranı %40,94; CpG sayısı 462.299; CpG gözlenen/beklenen oranı 0,275.
 - Tekrar (yumuşak maskeli) baz oranı %51,7.
@@ -27,7 +27,7 @@
 **Şekiller:** `sekil1_chr21_genel_iz.png` (100 kb pencerede N, GC%, CpG o/e), `sekil2_bolge_bilesimi.png`, `sekil3_dinukleotit_oe.png`.
 
 **CpG adaları**
-- UCSC hg38 `cpgIslandExt` tablosu indirildi (2026-12-05 20:06, MD5 `17da03fd8be6e33d2c09228df677a0f8`).
+- UCSC hg38 `cpgIslandExt` tablosu indirildi (2026-12-05 20:06 UTC, MD5 `17da03fd8be6e33d2c09228df677a0f8`).
 - chr21 üzerinde 446 ada var; hiçbiri N bölgesinde değil, 0 ada bölge sınırını kesiyor. Ortanca uzunluk 476 bp; adalar N dışı bazın %0,87'ini kaplıyor.
 - UCSC değerleri kendi FASTA'mızdan yeniden hesaplandı: CpG sayısı adaların %76,5'inde birebir aynı, %100,0'inde bizim sayımız ≥ UCSC (UCSC tekrarları maskeleyerek sayar).
 
@@ -43,4 +43,4 @@
 
 **Kullanılan yazılım:** Python 3.13.18, NumPy 2.4.6, pandas 2.2.3, Matplotlib 3.10.0 (Google Colab).
 
-**Sıradaki adımlar:** Diğer üyelerin bölge dosyalarını kullanabildiğini doğrulamak; grup içi kodları incelemek; rapordaki Veri bölümünü yazmak.
+**Sıradaki adımlar:** Her üye kendi bölgesinde QC ve kayan pencere analizi yapacak (Bölge 1 tamamlandı). B kural tabanlı tarama, C HMM parametreleri, D Viterbi, E değerlendirme ve TSS analizi; ayrıntılar `GOREVLER.md` dosyasında.

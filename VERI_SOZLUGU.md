@@ -17,7 +17,6 @@ Ham dosya değiştirilmez (salt okunur). Küçük harfler UCSC yumuşak maskesid
 | Dosya | Satır | Açıklama |
 |---|---|---|
 | `data/islenmis/chr21_N_bolgeleri.bed` | 52 | N koşuları (sentromer, boşluklar). Sonraki analizlerde dışarıda bırakılır. |
-| `data/islenmis/chr21_N_disi_bolgeler.bed` | 51 | N içermeyen dizi blokları. |
 | `data/islenmis/chr21_bolgeler_5.bed` | 5 | Üyelere dağıtılan 5 bölge (N dışı baz sayısına göre eşit). |
 | `data/islenmis/chr21_bolge{1-5}_Uye{A-E}.fa.gz` | – | Bölge dizileri; başlıkta genom koordinatı. Pencere konumuna bölge `start` değeri eklenerek genom koordinatına geçilir. |
 | `results/hazirlik/chr21_bilesim_ozeti.csv` | – | Tüm kromozom baz sayıları, GC%, CpG o/e. |
