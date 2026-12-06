@@ -1,0 +1,10 @@
+{
+  "kaynak": "UCSC Genome Browser, hg38 cpgIslandExt tablosu (tüm kromozomlar)",
+  "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/cpgIslandExt.txt.gz",
+  "dosya": "MBG403_Grup10/data/ham/cpgIslandExt.txt.gz",
+  "indirme_tarihi": "2026-12-05 20:06",
+  "boyut_bayt": 717984,
+  "md5": "17da03fd8be6e33d2c09228df677a0f8",
+  "son_yeniden_indirme": "2026-12-06 09:03",
+  "md5_ilk_indirmeyle_ayni": true
+}

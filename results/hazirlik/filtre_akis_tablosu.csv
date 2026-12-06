@@ -1,0 +1,5 @@
+adim,kalan_baz,cikarilan_baz,kalan_yuzde
+1. Ham FASTA (UCSC hg38 chr21),46709983,0,100.0
+2. N bazları maskelendi,40088619,6621364,85.82
+3. Diğer IUPAC kodları çıkarıldı,40088619,0,85.82
+4. 5 bölgeye bölündü (kayıp yok),40088619,0,85.82

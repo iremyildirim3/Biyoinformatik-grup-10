@@ -1,0 +1,6 @@
+name,ada_sayisi,ortanca_uzunluk,toplam_ada_bp,ortanca_GC,ortanca_oe,uye,ada_per_Mb
+bolge1_UyeA,105,391.0,88840,66.7,0.78,UyeA,13.1
+bolge2_UyeB,8,1051.0,7956,70.1,0.9450000000000001,UyeB,1.0
+bolge3_UyeC,19,636.0,14547,65.8,0.85,UyeC,2.37
+bolge4_UyeD,67,864.0,73145,66.0,0.88,UyeD,8.36
+bolge5_UyeE,247,367.0,163996,67.1,0.8,UyeE,30.81
