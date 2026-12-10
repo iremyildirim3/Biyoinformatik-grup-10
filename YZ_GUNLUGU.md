@@ -71,3 +71,9 @@
 - **Doğrulama:** Yeni betik Bölge 3'e uygulandığında ilk sürümün sayıları birebir elde edildi. ADA baz sayısı 446 adanın uzunluk toplamına eşit; tüm olasılık satırlarının toplamı 1. Tüm kromozom değerleri ayrı bir betikle yeniden hesaplanıp aynı bulundu.
 
 **Not:** Yapay zekâ kod iskeleti ve kontrol için kullanıldı. Tüm sayılar çalıştırılan koddan alındı.
+
+## 2026-12-07 – Viterbi kodu ve tüm kromozom çalıştırması (Üye D)
+- **Amaç:** Üye C'nin parametreleriyle Viterbi'yi yazmak, doğrulamak, tüm chr21'de çalıştırıp BED çıktısı ve süre notu üretmek.
+- **İstem:** Rumeysa, Claude'dan görev tanımına (GOREVLER.md, Üye D) uyan bir betik istedi: log-olasılıklı Viterbi, basit ve dinükleotit model, N bloklarında yeniden başlatma, ada birleştirme ve BED, elle hesaplanabilen test, süre ölçümü.
+- **Sonuç:** `scripts/viterbi_uyeD.py`; basit model 3.953, gelişmiş model 4.158 ada. Kod Claude tarafından yazıldı.
+- **Doğrulama:** (1) 4 bazlık "AACG" örneği elle hesaplandı, betikle aynı çıktı. (2) 12 bazlık 400 rastgele dizide tüm yollar kaba kuvvetle denendi, Viterbi her seferinde en iyi yolu buldu. (3) Ayrı yazılmış ikinci bir Viterbi 500 kb'lık bir parçada aynı adaları verdi. (4) BED'lerin sıralı, çakışmasız ve N bloklarıyla kesişmeyen olduğu kontrol edildi. (5) Rumeysa betiği kendi bilgisayarında çalıştırıp testlerin geçtiğini ve çıktıların paketteki dosyalarla aynı olduğunu kontrol etti.

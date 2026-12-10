@@ -1,0 +1,62 @@
+{
+  "uye": "Rumeysa Şimşek (UyeD)",
+  "dizi_uzunlugu": 46709983,
+  "n_disi_parca": 51,
+  "n_bloklari_bed_ile_ayni": true,
+  "parametreler": "results/uyeC/hmm_parametreleri.json",
+  "modeller": {
+    "basit": {
+      "ada_sayisi": 3953,
+      "toplam_bp": 2953035,
+      "medyan_uzunluk": 408.0,
+      "en_uzun": 12280,
+      "200bp_ve_ustu": 3112,
+      "medyan_gc": 63.4,
+      "medyan_oe": 0.368,
+      "en_iyi_yol_log_olasilik": -54697983.79958221,
+      "ucsc_karsilastirma": {
+        "ucsc_ada": 446,
+        "ucsc_yakalanan_ada": 436,
+        "hmm_ada": 3953,
+        "hmm_bp": 2953035,
+        "ucsc_bp": 348484,
+        "kesisim_bp": 329156,
+        "baz_duyarlilik": 0.9445,
+        "baz_kesinlik": 0.1115,
+        "not": "Ayrıntılı değerlendirme Üye E'nindir; bu yalnızca kaba bir kontroldür."
+      }
+    },
+    "gelismis": {
+      "ada_sayisi": 4158,
+      "toplam_bp": 2633053,
+      "medyan_uzunluk": 298.0,
+      "en_uzun": 11108,
+      "200bp_ve_ustu": 2924,
+      "medyan_gc": 64.38,
+      "medyan_oe": 0.502,
+      "en_iyi_yol_log_olasilik": -53566267.63803423,
+      "ucsc_karsilastirma": {
+        "ucsc_ada": 446,
+        "ucsc_yakalanan_ada": 445,
+        "hmm_ada": 4158,
+        "hmm_bp": 2633053,
+        "ucsc_bp": 348484,
+        "kesisim_bp": 338826,
+        "baz_duyarlilik": 0.9723,
+        "baz_kesinlik": 0.1287,
+        "not": "Ayrıntılı değerlendirme Üye E'nindir; bu yalnızca kaba bir kontroldür."
+      }
+    }
+  },
+  "sure": {
+    "okuma_kodlama_sn": 0.96,
+    "viterbi_basit_sn": 8.2,
+    "viterbi_gelismis_sn": 9.3,
+    "hiz_karsilastirma_200kb": {
+      "duz_uygulama_sn": 0.84,
+      "bu_uygulama_sn": 0.03,
+      "hizlanma_kat": 25.5
+    }
+  },
+  "tarih": "2026-12-07 07:52"
+}

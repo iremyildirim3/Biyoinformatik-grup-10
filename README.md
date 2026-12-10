@@ -53,7 +53,8 @@ scripts/                  üyelerin analiz betikleri ve bağımsız kontrol beti
 results/hazirlik/         veri hazırlığı tabloları ve şekilleri
 results/uyeB/             kural tabanlı tarama sonuçları (Üye B)
 results/uyeC/             HMM parametreleri (Üye C)
-belgeler/                 ilerleme notu (md + pdf), ham veri belgesi (md + pdf), filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/, belgeler/uyeC/)
+results/uyeD/             Viterbi ayrıntıları (Üye D); HMM adaları: results/hmm_adalari_basit.bed, results/hmm_adalari_gelismis.bed
+belgeler/                 ilerleme notu (md + pdf), ham veri belgesi (md + pdf), filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/, belgeler/uyeC/, belgeler/uyeD/)
 toplantilar/              toplantı notları (YYYY-AA-GG.md)
 ```
 

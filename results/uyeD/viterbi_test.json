@@ -1,0 +1,32 @@
+{
+  "elle_ornek": {
+    "dizi": "AACG",
+    "bulunan_yol": "DDAA",
+    "beklenen_yol": "DDAA",
+    "bulunan_olasilik": 0.0009216,
+    "beklenen_olasilik": 0.0009216000000000005,
+    "gecti": true
+  },
+  "kaba_kuvvet": {
+    "dizi_sayisi": 400,
+    "uzunluk": 12,
+    "denenen_yol": 4096,
+    "hatali": 0,
+    "gecti": true
+  },
+  "yapay_ada": {
+    "gercek": [
+      3000,
+      4000
+    ],
+    "bulunan": [
+      [
+        2994,
+        4000
+      ]
+    ],
+    "gecti": true
+  },
+  "hepsi_gecti": true,
+  "sure_sn": 7.65
+}
