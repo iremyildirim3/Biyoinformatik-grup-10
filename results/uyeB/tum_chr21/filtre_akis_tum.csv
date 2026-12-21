@@ -1,0 +1,11 @@
+tarama,adim,islem,sonra
+maskesiz,1,200 bp pencere / 50 bp adım (0. bazdan),934196
+maskesiz,2,N içeren pencereler atlandı,801571
+maskesiz,3,GC > %50 ve o/e > 0.6,17732
+maskesiz,4,örtüşen/bitişik pencereler birleştirildi,4336
+maskesiz,5,uzunluk ≥ 200 bp,4336
+maskeli,1,200 bp pencere / 50 bp adım (0. bazdan),934196
+maskeli,2,N içeren pencereler atlandı (tekrarlar N sayıldı),263678
+maskeli,3,GC > %50 ve o/e > 0.6,7376
+maskeli,4,örtüşen/bitişik pencereler birleştirildi,1723
+maskeli,5,uzunluk ≥ 200 bp,1723

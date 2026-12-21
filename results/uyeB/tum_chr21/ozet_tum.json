@@ -1,0 +1,71 @@
+{
+  "uye": "Eylem Alkın (UyeB)",
+  "kapsam": "tüm chr21 (0–46709983), tek geçiş",
+  "parametreler": {
+    "pencere": 200,
+    "adim": 50,
+    "GC_yuzde": 50.0,
+    "oe": 0.6,
+    "min_uzunluk": 200
+  },
+  "teslim_bed": "results/kural_tabanli_adalar.bed",
+  "sonuc": {
+    "maskesiz": {
+      "sayimlar": {
+        "pencere_toplam": 934196,
+        "pencere_N_siz": 801571,
+        "pencere_N_iceren": 132625,
+        "aday_pencere": 17732,
+        "birlesik_bolge": 4336,
+        "ada_ge_min_len": 4336
+      },
+      "ucsc": {
+        "kural_ada": 4336,
+        "ucsc_ada": 446,
+        "ucsc_yakalanan_ada": 439,
+        "ucsc_ile_ortusen_kural_adasi": 485,
+        "kesisim_bp": 333086,
+        "kural_bp": 1600350,
+        "ucsc_bp": 348484,
+        "baz_duyarlilik": 0.9558,
+        "baz_kesinlik": 0.2081,
+        "jaccard": 0.2061,
+        "ada_bazlarinda_tekrar_orani": 0.4957,
+        "cogunlugu_tekrar_olan_ada": 2556
+      },
+      "medyan_uzunluk": 300.0,
+      "en_uzun": 13750,
+      "ortalama_gc": 56.05,
+      "ortalama_oe": 0.682
+    },
+    "maskeli": {
+      "sayimlar": {
+        "pencere_toplam": 934196,
+        "pencere_N_siz": 263678,
+        "pencere_N_iceren": 670518,
+        "aday_pencere": 7376,
+        "birlesik_bolge": 1723,
+        "ada_ge_min_len": 1723
+      },
+      "ucsc": {
+        "kural_ada": 1723,
+        "ucsc_ada": 446,
+        "ucsc_yakalanan_ada": 434,
+        "ucsc_ile_ortusen_kural_adasi": 620,
+        "kesisim_bp": 289106,
+        "kural_bp": 652350,
+        "ucsc_bp": 348484,
+        "baz_duyarlilik": 0.8296,
+        "baz_kesinlik": 0.4432,
+        "jaccard": 0.4062,
+        "ada_bazlarinda_tekrar_orani": 0.0,
+        "cogunlugu_tekrar_olan_ada": 0
+      },
+      "medyan_uzunluk": 300.0,
+      "en_uzun": 3400,
+      "ortalama_gc": 60.48,
+      "ortalama_oe": 0.702
+    }
+  },
+  "tarih": "2026-12-21 13:49"
+}

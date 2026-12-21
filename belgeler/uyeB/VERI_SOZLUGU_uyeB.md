@@ -1,4 +1,4 @@
-# Veri Sözlüğü – Üye B katkıları
+# Veri Sözlüğü – Üye B (Eylem Alkın) katkıları
 
 | Dosya | Kaynak / türetim | Sürüm / tarih | Boyut / satır | Sütunlar ve anlamları | Notlar |
 |-------|------------------|---------------|---------------|-----------------------|--------|
@@ -13,6 +13,15 @@
 | results/uyeB/sekil_ada_uzunluk_dagilimi.png | Matplotlib | 06.12.2026 | – | – | Histogram |
 | results/uyeB/ozet.json | Betik özeti | 06.12.2026 | – | parametreler + sayılar | Tekrarlanabilirlik |
 | results/uyeB/yazilim_surumleri.json | Çalışma ortamı | 06.12.2026 | – | python, numpy, pandas, matplotlib | Rapor için |
+| data/islenmis/chr21_cpgIslands.bed | UCSC cpgIslandExt (Üye A) | hg38, 05.12.2026 | 446 satır | chrom, start, end, name | Tüm kromozom karşılaştırması |
+| **results/kural_tabanli_adalar.bed** | Tüm chr21, maskesiz tarama (asıl teslim) | 21.12.2026 | 4.336 satır | chrom, start, end, name, score | Üye E bu dosyayı kullanır |
+| results/uyeB/tum_chr21/kural_tabanli_adalar_maskesiz.csv | Aynı adalar + istatistik | 21.12.2026 | 4.336 satır | + length, gc, oe, cpg | |
+| results/uyeB/tum_chr21/kural_tabanli_adalar_maskeli.bed | Tekrarlar N sayılarak tarama | 21.12.2026 | 1.723 satır | chrom, start, end, name, score | Karşılaştırma için |
+| results/uyeB/tum_chr21/kural_tabanli_adalar_maskeli.csv | Aynı adalar + istatistik | 21.12.2026 | 1.723 satır | + length, gc, oe, cpg | |
+| results/uyeB/tum_chr21/filtre_akis_tum.csv | Her adımda kalan pencere/ada sayısı | 21.12.2026 | 10 satır | tarama, adim, islem, sonra | İki tarama |
+| results/uyeB/tum_chr21/ozet_tum.json | Parametreler, sayımlar, UCSC karşılaştırması, tekrar oranı | 21.12.2026 | – | – | İki tarama |
+| results/uyeB/tum_chr21/sekil_*.png | Uzunluk dağılımı, kromozom boyunca dağılım, UCSC adalarının çevresi | 21.12.2026 | 3 şekil | – | |
+| results/uyeB/tum_chr21/yazilim_surumleri.json | Çalışma ortamı | 21.12.2026 | – | python, numpy, pandas, matplotlib | |
 
 **Parametreler (kural):**
 - Pencere: 200 bp, adım 50 bp
@@ -21,3 +30,5 @@
 - Formül: o/e = (CpG sayısı × pencere uzunluğu) / (C sayısı × G sayısı)
 
 **Koordinat:** Tüm BED'ler 0 tabanlı, yarı açık (UCSC uyumlu).
+
+**Tüm kromozom taraması:** Pencere ızgarası kromozomun 0. bazından başlar (bölge sınırlarına bağlı değildir). Maskeli taramada ham dizideki küçük harfli bazlar (RepeatMasker/TRF tekrarları) N sayılır.

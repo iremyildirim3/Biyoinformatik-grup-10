@@ -77,3 +77,9 @@
 - **İstem:** Rumeysa, Claude'dan görev tanımına (GOREVLER.md, Üye D) uyan bir betik istedi: log-olasılıklı Viterbi, basit ve dinükleotit model, N bloklarında yeniden başlatma, ada birleştirme ve BED, elle hesaplanabilen test, süre ölçümü.
 - **Sonuç:** `scripts/viterbi_uyeD.py`; basit model 3.953, gelişmiş model 4.158 ada. Kod Claude tarafından yazıldı.
 - **Doğrulama:** (1) 4 bazlık "AACG" örneği elle hesaplandı, betikle aynı çıktı. (2) 12 bazlık 400 rastgele dizide tüm yollar kaba kuvvetle denendi, Viterbi her seferinde en iyi yolu buldu. (3) Ayrı yazılmış ikinci bir Viterbi 500 kb'lık bir parçada aynı adaları verdi. (4) BED'lerin sıralı, çakışmasız ve N bloklarıyla kesişmeyen olduğu kontrol edildi. (5) Rumeysa betiği kendi bilgisayarında çalıştırıp testlerin geçtiğini ve çıktıların paketteki dosyalarla aynı olduğunu kontrol etti.
+
+## 2026-12-21 – Tüm kromozom taramasının incelenmesi (Üye A, Üye B için)
+- **Amaç:** Üye B'nin tüm chr21 tarama paketini depoya girmeden önce incelemek ve kontrol etmek.
+- **İstem:** Üye A, Claude'dan paketi incelemesini, sonuçları kontrol etmesini ve bulunan eksikleri gidermesini istedi.
+- **Sonuç:** İncelemede paketteki 4.312 adalık sonuç doğrulandı; bölgeleri birleştiren kodun eksik olduğu, pencere ızgarasının her bölgede yeniden başladığı, maskeli taramanın yapılmadığı ve teslim dosyasının adının görev tanımından farklı olduğu görüldü. Bu eksikleri gideren `scripts/kural_tabanli_tarama_tum_uyeB.py` betiği Claude tarafından yazıldı.
+- **Doğrulama:** Üye B'nin kendi tarama fonksiyonu kromozoma tek parça olarak uygulandığında yeni betikle aynı 4.336 ada çıktı. UCSC örtüşmesi (439/446 ada, Jaccard 0,206) ve tekrar oranı (%49,6) ayrı bir hesapla yeniden bulundu. BED'in sıralı, çakışmasız ve 5 sütunlu olduğu kontrol edildi.

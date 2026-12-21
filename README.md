@@ -51,7 +51,7 @@ data/islenmis/            N maskesi, 5 bölge (BED + FASTA), CpG adası BED'leri
 notebooks/                Colab defterleri
 scripts/                  üyelerin analiz betikleri ve bağımsız kontrol betiği
 results/hazirlik/         veri hazırlığı tabloları ve şekilleri
-results/uyeB/             kural tabanlı tarama sonuçları (Üye B)
+results/uyeB/             kural tabanlı tarama ayrıntıları (Üye B); tüm chr21 adaları: results/kural_tabanli_adalar.bed
 results/uyeC/             HMM parametreleri (Üye C)
 results/uyeD/             Viterbi ayrıntıları (Üye D); HMM adaları: results/hmm_adalari_basit.bed, results/hmm_adalari_gelismis.bed
 belgeler/                 ilerleme notu (md + pdf), ham veri belgesi (md + pdf), filtre akış tablosu; üyelerin belgeleri alt klasörlerde (belgeler/uyeB/, belgeler/uyeC/, belgeler/uyeD/)

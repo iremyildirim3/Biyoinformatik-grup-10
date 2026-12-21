@@ -1,64 +1,40 @@
-# Üye B Paketi – Kural Tabanlı CpG Adası Taraması
+# Üye B – Kural Tabanlı CpG Adası Taraması (Eylem Alkın)
 
-**Grup 10 · MBG403 Biyoinformatik · Üye B: Eylem Alkın · Ara kontrol 06.12.2026**
+**Grup 10 · MBG403 Biyoinformatik · Güncelleme 21.12.2026**
 
-## Depodaki dosyalar
+## Asıl sonuç: tüm chr21
 
-```
-scripts/kural_tabanli_tarama_uyeB.py   ← results/uyeB/ içindeki her dosyayı bu betik üretir
-results/uyeB/
-├── kural_adalari_bolge2.bed
-├── kural_adalari_bolge2.csv
-├── ucsc_karsilastirma.json
-├── pencere_istatistik.csv
-├── sekil_kayan_pencere_ucsc_cevresi.png
-├── sekil_ada_uzunluk_dagilimi.png
-├── ozet.json
-└── yazilim_surumleri.json
-belgeler/uyeB/
-├── README_UyeB.md
-├── ilerleme_notu_uyeB.md              ← ara kontrol ilerleme notu
-├── VERI_SOZLUGU_uyeB.md
-└── filtre_akis_kural.md
-```
-
-YZ kayıtları depo kökündeki `YZ_GUNLUGU.md` dosyasındadır.
-
-## Nasıl çalıştırılır
-
-Betik grubun depo kök klasöründen çalıştırılır; girdiler depodaki `data/` klasöründen okunur:
+| Dosya | İçerik |
+|---|---|
+| **`results/kural_tabanli_adalar.bed`** | Tüm kromozomda kural tabanlı adalar (maskesiz tarama, 4.336 ada). Üye E değerlendirmede bu dosyayı kullanır. |
+| `results/uyeB/tum_chr21/` | Maskeli tarama BED'i, iki taramanın ada tabloları, filtre akış tablosu, özet, üç şekil, yazılım sürümleri |
+| `scripts/kural_tabanli_tarama_tum_uyeB.py` | Yukarıdaki her dosyayı bu betik üretir |
 
 ```bash
-python scripts/kural_tabanli_tarama_uyeB.py
+python scripts/kural_tabanli_tarama_tum_uyeB.py     # depo kök klasöründen, ~10 sn
 ```
 
-Varsayılan girdiler:
+Girdiler: `data/ham/chr21.fa.gz` (küçük harfler tekrarlar için gerekir) ve `data/islenmis/chr21_cpgIslands.bed`. Gerekenler: Python 3, NumPy, pandas, Matplotlib.
 
-| Girdi | Dosya |
-|---|---|
-| Bölge dizisi | `data/islenmis/chr21_bolge2_UyeB.fa.gz` |
-| UCSC adaları | `data/islenmis/chr21_cpgIslands_bolge2_UyeB.bed` |
-| Tekrar oranı için ham dizi | `data/ham/chr21.fa.gz` (küçük harfler tekrarlardır; bölge FASTA'ları büyük harfe çevrilmiştir) |
+**Yöntem:** 200 bp pencere, 50 bp adım; N içeren pencereler atlanır; GC > %50 ve CpG o/e > 0,6 olan pencereler aday; örtüşen ya da bitişik adaylar birleştirilir; ≥ 200 bp olanlar tutulur (Gardiner-Garden & Frommer 1987). Pencere ızgarası kromozomun 0. bazından başlar, bölge sınırlarına bağlı değildir. Tarama iki kez yapılır: maskesiz (bütün bazlar) ve maskeli (tekrar bölgeleri N sayılır).
 
-Gerekenler: Python 3, NumPy, pandas, Matplotlib. Biopython ve bedtools gerekmez; UCSC karşılaştırması betik içinde yapılır.
+| | Maskesiz | Maskeli |
+|---|---|---|
+| Ada | **4.336** | 1.723 |
+| Medyan / en uzun | 300 / 13.750 bp | 300 / 3.400 bp |
+| Yakalanan UCSC adası (446) | 439 | 434 |
+| Baz duyarlılığı / kesinliği | 0,956 / 0,208 | 0,830 / 0,443 |
+| Jaccard | 0,206 | 0,406 |
+| Ada bazlarında tekrar oranı | %49,6 | – |
 
-## Kısa sonuç
+## Ara kontrol sonucu: bölge 2
 
-| Metrik | Değer |
-|--------|-------|
-| Bölge | chr21:14.578.925–22.596.649 (8.017.724 bp, N yok) |
-| Pencere (200 bp / 50 bp) | 160.351 |
-| Aday pencere (GC > %50 ve o/e > 0,6) | 1.358 |
-| Kural tabanlı ada (≥ 200 bp) | **420** |
-| UCSC adası (bölge) | 8 |
-| UCSC adası yakalanan | 8/8 |
-| Baz düzeyinde duyarlılık / kesinlik | 0,998 / 0,059 |
-| Jaccard | 0,059 |
-| Medyan / en uzun ada | 300 bp / 1.900 bp |
-| Ada bazlarında tekrar oranı | %83,1 (420 adanın 399'u çoğunlukla tekrar) |
+İlk tarama yalnızca bölge 2'de yapılmıştı (chr21:14.578.925–22.596.649; 420 ada). Bu dosyalar `scripts/kural_tabanli_tarama_uyeB.py` ve `results/uyeB/` altında duruyor; ara kontrolün kaydı olarak değiştirilmedi.
 
-Kural yöntemi tekrar dizilerini maskelemeden çalıştığı için UCSC'ye göre çok daha fazla ada bulur. Ham dizideki küçük harflere göre bulunan adaların büyük çoğunluğu tekrar bölgesindedir; UCSC `cpgIslandExt` ise tekrarları maskelenmiş diziden hesaplanır.
+## Belgeler
 
-## Ortak BED şeması
-
-`chrom  start  end  name  score` · 0 tabanlı, yarı açık. `score` = o/e × 500 (en fazla 1000).
+- `belgeler/uyeB/ilerleme_notu_uyeB.md`: ilerleme notu (21.12 güncel)
+- `belgeler/uyeB/filtre_akis_kural_tum.md`: tüm kromozom filtre akışı
+- `belgeler/uyeB/filtre_akis_kural.md`: bölge 2 filtre akışı
+- `belgeler/uyeB/VERI_SOZLUGU_uyeB.md`: dosyalar ve sütunlar
+- YZ kayıtları depo kökündeki `YZ_GUNLUGU.md` dosyasındadır.
