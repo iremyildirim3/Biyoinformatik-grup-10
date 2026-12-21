@@ -4,6 +4,7 @@ ve çıktılarla karşılaştırır.
 Kullanım: python scripts/bagimsiz_kontrol.py <klasör>
   <klasör>: depo kökü ya da Grup10_ciktilar.zip'in açıldığı klasör.
 """
+import glob
 import sys, os, gzip, re, json, hashlib, csv, random
 import numpy as np, pandas as pd
 
@@ -178,6 +179,9 @@ kontrol("Eşiği geçen 4.262", int(gecen.sum()) == 4262 and (gecen == pen.esik_
 # ---------- 9. Belgeler ----------
 soz_yol = next(y for y in (f"{K}/VERI_SOZLUGU.md", f"{K}/belgeler_hazirlik/VERI_SOZLUGU.md") if os.path.exists(y))
 soz = open(soz_yol).read()
+# üyelerin kendi veri sözlükleri de belgedir (belgeler/uyeX/VERI_SOZLUGU_uyeX.md)
+for y in sorted(glob.glob(f"{K}/belgeler/uye*/VERI_SOZLUGU_*.md")):
+    soz += "\n" + open(y).read()
 eksik = []
 for kok, _, dosyalar in [x for x in os.walk(K) if os.path.relpath(x[0], K).split(os.sep)[0] in ("data", "results")]:
     for d in dosyalar:

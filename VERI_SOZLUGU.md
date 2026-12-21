@@ -61,3 +61,13 @@ Koordinatlar 0 tabanlı, yarı açıktır. UCSC bu adaları tekrarları maskelen
 | `results/hazirlik/sekil8_bolge1_UyeA_bilinen_adalar.png` | – | Üç bilinen UCSC adasının ±3 kb çevresi. |
 
 **Çapraz kontrol:** Adaların %76,5'inde CpG sayısı UCSC ile birebir aynıdır; adaların %100,0'inde bizim sayımız UCSC'ninkine eşit ya da ondan büyüktür. Fark, UCSC'nin tekrar bölgelerini maskeleyerek saymasından kaynaklanır.
+
+## Üyelerin dosyaları
+
+Her üyenin ürettiği dosyalar kendi veri sözlüğünde anlatılır:
+
+| Üye | Veri sözlüğü | Ana sonuç |
+|---|---|---|
+| B – Eylem Alkın | [belgeler/uyeB/VERI_SOZLUGU_uyeB.md](belgeler/uyeB/VERI_SOZLUGU_uyeB.md) | `results/kural_tabanli_adalar.bed` |
+| C – Nida Koşmat | [belgeler/uyeC/VERI_SOZLUGU_uyeC.md](belgeler/uyeC/VERI_SOZLUGU_uyeC.md) | `results/uyeC/hmm_parametreleri.json` |
+| D – Rumeysa Şimşek | [belgeler/uyeD/VERI_SOZLUGU_uyeD.md](belgeler/uyeD/VERI_SOZLUGU_uyeD.md) | `results/hmm_adalari_basit.bed`, `results/hmm_adalari_gelismis.bed` |

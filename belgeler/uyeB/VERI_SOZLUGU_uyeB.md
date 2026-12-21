@@ -20,7 +20,7 @@
 | results/uyeB/tum_chr21/kural_tabanli_adalar_maskeli.csv | Aynı adalar + istatistik | 21.12.2026 | 1.723 satır | + length, gc, oe, cpg | |
 | results/uyeB/tum_chr21/filtre_akis_tum.csv | Her adımda kalan pencere/ada sayısı | 21.12.2026 | 10 satır | tarama, adim, islem, sonra | İki tarama |
 | results/uyeB/tum_chr21/ozet_tum.json | Parametreler, sayımlar, UCSC karşılaştırması, tekrar oranı | 21.12.2026 | – | – | İki tarama |
-| results/uyeB/tum_chr21/sekil_*.png | Uzunluk dağılımı, kromozom boyunca dağılım, UCSC adalarının çevresi | 21.12.2026 | 3 şekil | – | |
+| results/uyeB/tum_chr21/sekil_uzunluk_dagilimi_tum.png, sekil_kromozom_dagilimi.png, sekil_kayan_pencere_ucsc_cevresi_tum.png | Uzunluk dağılımı, kromozom boyunca dağılım, UCSC adalarının çevresi | 21.12.2026 | 3 şekil | – | |
 | results/uyeB/tum_chr21/yazilim_surumleri.json | Çalışma ortamı | 21.12.2026 | – | python, numpy, pandas, matplotlib | |
 
 **Parametreler (kural):**
