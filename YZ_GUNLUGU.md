@@ -83,3 +83,7 @@
 - **İstem:** Üye A, Claude'dan paketi incelemesini, sonuçları kontrol etmesini ve bulunan eksikleri gidermesini istedi.
 - **Sonuç:** İncelemede paketteki 4.312 adalık sonuç doğrulandı; bölgeleri birleştiren kodun eksik olduğu, pencere ızgarasının her bölgede yeniden başladığı, maskeli taramanın yapılmadığı ve teslim dosyasının adının görev tanımından farklı olduğu görüldü. Bu eksikleri gideren `scripts/kural_tabanli_tarama_tum_uyeB.py` betiği Claude tarafından yazıldı.
 - **Doğrulama:** Üye B'nin kendi tarama fonksiyonu kromozoma tek parça olarak uygulandığında yeni betikle aynı 4.336 ada çıktı. UCSC örtüşmesi (439/446 ada, Jaccard 0,206) ve tekrar oranı (%49,6) ayrı bir hesapla yeniden bulundu. BED'in sıralı, çakışmasız ve 5 sütunlu olduğu kontrol edildi.
+
+## 2026-12-21 – Rapor ve sunum hazırlığı
+
+**Rapor ve sunum hazırlığı:** Hazırlık sürecinde Claude'dan yardım alındı (bölüm düzeni, metin taslağı, slayt yerleşimi). Bütün sayılar ve şekiller depodaki çıktılardan alındı; her bölüm sahibi tarafından gözden geçirilip düzenlendi. Kaynakçadaki künyeler yayıncı ve PubMed/Crossref kayıtlarıyla tek tek kontrol edildi.
