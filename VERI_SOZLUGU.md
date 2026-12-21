@@ -1,3 +1,5 @@
+# Veri sözlüğü
+
 ## Veri hazırlığı dosyaları
 
 **Ham veri**
@@ -6,7 +8,7 @@
 |---|---|---|---|---|
 | `data/ham/chr21.fa.gz` | https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr21.fa.gz | UCSC hg38 (GRCh38) | 2026-12-05 18:35 | `184df2bd9b812b6e6b6da16c6021369e` |
 
-Colab ortamı sıfırlandığında dosya yeniden indirilir; her seferinde MD5 ilk indirmeyle karşılaştırılır (son yeniden indirme: bu oturumda yok, MD5 aynı).
+Colab ortamı sıfırlandığında dosya yeniden indirilir; her seferinde MD5 ilk indirmeyle karşılaştırılır (son yeniden indirme: 2026-12-06 09:03 UTC, MD5 aynı).
 
 Ham dosya değiştirilmez (salt okunur). Küçük harfler UCSC yumuşak maskesidir (RepeatMasker/TRF tekrarları).
 
@@ -15,7 +17,6 @@ Ham dosya değiştirilmez (salt okunur). Küçük harfler UCSC yumuşak maskesid
 | Dosya | Satır | Açıklama |
 |---|---|---|
 | `data/islenmis/chr21_N_bolgeleri.bed` | 52 | N koşuları (sentromer, boşluklar). Sonraki analizlerde dışarıda bırakılır. |
-| `data/islenmis/chr21_N_disi_bolgeler.bed` | 51 | N içermeyen dizi blokları. |
 | `data/islenmis/chr21_bolgeler_5.bed` | 5 | Üyelere dağıtılan 5 bölge (N dışı baz sayısına göre eşit). |
 | `data/islenmis/chr21_bolge{1-5}_Uye{A-E}.fa.gz` | – | Bölge dizileri; başlıkta genom koordinatı. Pencere konumuna bölge `start` değeri eklenerek genom koordinatına geçilir. |
 | `results/hazirlik/chr21_bilesim_ozeti.csv` | – | Tüm kromozom baz sayıları, GC%, CpG o/e. |
@@ -54,9 +55,9 @@ Koordinatlar 0 tabanlı, yarı açıktır. UCSC bu adaları tekrarları maskelen
 | `results/hazirlik/sekil4_cpg_ada_dagilimlari.png` | – | Ada uzunluğu (log), GC% ve o/e histogramları. |
 | `results/hazirlik/sekil5_cpg_ada_konumlari.png` | – | Adaların kromozom üzerindeki konumu ve 100 kb GC%. |
 | `results/hazirlik/sekil6_bolge_cpg_yogunlugu.png` | – | Bölge başına ada yoğunluğu. |
-| `results/hazirlik/bolge2_UyeB_QC.csv` | 10 | Üye A bölgesinin QC özeti (11f). |
-| `results/hazirlik/bolge2_UyeB_kayan_pencere_200_50.tsv.gz` | 160,351 | 200 bp / 50 bp kayan pencere: `chrom, start, end, GC_yuzde, CpG_oe, CpG_sayisi, N, esik_gecti`; genom koordinatı, N içeren pencerelerde değerler boş. |
-| `results/hazirlik/sekil7_bolge2_UyeB_kayan_pencere.png` | – | Bölge boyunca GC% ve CpG o/e izi; N blokları ve UCSC adaları. |
-| `results/hazirlik/sekil8_bolge2_UyeB_bilinen_adalar.png` | – | Üç bilinen UCSC adasının ±3 kb çevresi. |
+| `results/hazirlik/bolge1_UyeA_QC.csv` | 10 | Üye A bölgesinin QC özeti (11f). |
+| `results/hazirlik/bolge1_UyeA_kayan_pencere_200_50.tsv.gz` | 291,575 | 200 bp / 50 bp kayan pencere: `chrom, start, end, GC_yuzde, CpG_oe, CpG_sayisi, N, esik_gecti`; genom koordinatı, N içeren pencerelerde değerler boş. |
+| `results/hazirlik/sekil7_bolge1_UyeA_kayan_pencere.png` | – | Bölge boyunca GC% ve CpG o/e izi; N blokları ve UCSC adaları. |
+| `results/hazirlik/sekil8_bolge1_UyeA_bilinen_adalar.png` | – | Üç bilinen UCSC adasının ±3 kb çevresi. |
 
 **Çapraz kontrol:** Adaların %76,5'inde CpG sayısı UCSC ile birebir aynıdır; adaların %100,0'inde bizim sayımız UCSC'ninkine eşit ya da ondan büyüktür. Fark, UCSC'nin tekrar bölgelerini maskeleyerek saymasından kaynaklanır.
