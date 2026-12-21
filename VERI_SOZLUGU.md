@@ -59,6 +59,10 @@ Koordinatlar 0 tabanlı, yarı açıktır. UCSC bu adaları tekrarları maskelen
 | `results/hazirlik/bolge1_UyeA_kayan_pencere_200_50.tsv.gz` | 291,575 | 200 bp / 50 bp kayan pencere: `chrom, start, end, GC_yuzde, CpG_oe, CpG_sayisi, N, esik_gecti`; genom koordinatı, N içeren pencerelerde değerler boş. |
 | `results/hazirlik/sekil7_bolge1_UyeA_kayan_pencere.png` | – | Bölge boyunca GC% ve CpG o/e izi; N blokları ve UCSC adaları. |
 | `results/hazirlik/sekil8_bolge1_UyeA_bilinen_adalar.png` | – | Üç bilinen UCSC adasının ±3 kb çevresi. |
+| `results/hazirlik/bolge2_UyeB_QC.csv` | 10 | Üye B bölgesinin QC özeti (11f). |
+| `results/hazirlik/bolge2_UyeB_kayan_pencere_200_50.tsv.gz` | 160,351 | Üye B bölgesinde 200 bp / 50 bp kayan pencere; sütunlar Bölge 1 tablosuyla aynı. Bölgede N yok. |
+| `results/hazirlik/sekil7_bolge2_UyeB_kayan_pencere.png` | – | Üye B bölgesi boyunca GC% ve CpG o/e izi; UCSC adaları. |
+| `results/hazirlik/sekil8_bolge2_UyeB_bilinen_adalar.png` | – | Üye B bölgesindeki bilinen UCSC adalarının ±3 kb çevresi. |
 
 **Çapraz kontrol:** Adaların %76,5'inde CpG sayısı UCSC ile birebir aynıdır; adaların %100,0'inde bizim sayımız UCSC'ninkine eşit ya da ondan büyüktür. Fark, UCSC'nin tekrar bölgelerini maskeleyerek saymasından kaynaklanır.
 
