@@ -96,3 +96,9 @@
 - **Kontrol:** Bedtools yerine Python ile yapılan hesaplar, depodaki önceki sonuçlarla karşılaştırıldı: kural tabanlı ve HMM için duyarlılık, kesinlik ve Jaccard değerleri Üye B ve Üye D'nin özetleriyle aynı çıktı. Eşik taraması Üye B'nin tarama fonksiyonunu kullanıyor; varsayılan ayar onun sonucunu (4.336 / 1.723 ada) birebir verdi. Bölge 5 QC kodu, bölge 2 için çalıştırıldığında Üye B'nin yüklediği dosyalarla aynı içeriği üretti. TSS adımının kodu önce yapay bir TSS listesiyle denendi; rastgele karıştırmanın beklenen değeri, adaların kapladığı alan oranıyla tutarlı çıktı.
 - **TSS verisi:** Çalışma ortamı UCSC'ye bağlanamadığı için veri, Claude tarafından bilgisayardaki tarayıcı üzerinden UCSC REST API'den okundu ve TSS listesine çevrildi. Tarayıcıda hesaplanan SHA-256 değeri, aktarılan listeyle karşılaştırılarak doğrulandı. Kaynak, tarih ve kontrol değerleri `data/ham/TSS_INDIRME_BILGISI.json` dosyasında.
 - **Elle yapılan:** Özel iz UCSC Genome Browser'a elle yüklendi ve ekran görüntüsü elle alındı; görüntü yalnızca kırpıldı.
+
+## 2026-12-22 – Bölge 3 QC ve kayan pencere (Üye C)
+- **Amaç:** Ödevdeki "her üye kendi bölgesinde QC ve kayan pencere analizi yapar" maddesi.
+- **İstem:** Claude'dan veri hazırlığı defterindeki 11f hücresini `UYE = "UyeC"` ile çalıştırması istendi. Hücrenin kodu değiştirilmedi.
+- **Sonuç:** `results/hazirlik/bolge3_UyeC_QC.csv`, `bolge3_UyeC_kayan_pencere_200_50.tsv.gz` ve Şekil 7–8. 160.351 pencere, hepsi N içermiyor. Eşiği geçen 1.553 pencere (%0,97); bunların %19,4'ü bir UCSC adasıyla örtüşüyor ve bölgedeki 19 UCSC adasını içeren pencerelerin %82,2'si eşiği geçiyor. Bölgenin GC oranı %36,97, CpG o/e 0,210.
+- **Doğrulama:** Hücrenin kendi kontrolü (rastgele pencerelerin ayrı bir hesapla karşılaştırılması) geçti. GC, o/e ve ada sayısı raporun Tablo 1'iyle aynı. Eşiği geçen pencere sayısı (1.553), Üye B'nin tüm kromozom taramasında bölge 3 için bulduğu aday pencere sayısıyla aynı.
