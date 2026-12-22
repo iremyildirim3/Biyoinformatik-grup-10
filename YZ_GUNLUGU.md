@@ -87,3 +87,12 @@
 ## 2026-12-21 – Rapor ve sunum hazırlığı
 
 **Rapor ve sunum hazırlığı:** Hazırlık sürecinde Claude'dan yardım alındı (bölüm düzeni, metin taslağı, slayt yerleşimi). Bütün sayılar ve şekiller depodaki çıktılardan alındı; her bölüm sahibi tarafından gözden geçirilip düzenlendi. Kaynakçadaki künyeler yayıncı ve PubMed/Crossref kayıtlarıyla tek tek kontrol edildi.
+
+## 2026-12-22 – Değerlendirme, eşik duyarlılığı, TSS analizi ve bölge 5 QC (Üye E)
+
+- **Araç:** Claude (Anthropic)
+- **Amaç:** Dört yöntemin UCSC adalarıyla karşılaştırılması, eşik duyarlılık tablosu, ada uzunluk dağılımı, TSS–ada örtüşmesi ve bölge 5 QC'si.
+- **Yapılan:** `scripts/degerlendirme_uyeE.py` betiği, `belgeler/uyeE/` belgeleri ve UCSC özel iz dosyası Claude ile hazırlandı. Bölge 5 QC'si defterin 11f hücresi değiştirilmeden (`UYE = "UyeE"`) çalıştırılarak üretildi.
+- **Kontrol:** Bedtools yerine Python ile yapılan hesaplar, depodaki önceki sonuçlarla karşılaştırıldı: kural tabanlı ve HMM için duyarlılık, kesinlik ve Jaccard değerleri Üye B ve Üye D'nin özetleriyle aynı çıktı. Eşik taraması Üye B'nin tarama fonksiyonunu kullanıyor; varsayılan ayar onun sonucunu (4.336 / 1.723 ada) birebir verdi. Bölge 5 QC kodu, bölge 2 için çalıştırıldığında Üye B'nin yüklediği dosyalarla aynı içeriği üretti. TSS adımının kodu önce yapay bir TSS listesiyle denendi; rastgele karıştırmanın beklenen değeri, adaların kapladığı alan oranıyla tutarlı çıktı.
+- **TSS verisi:** Çalışma ortamı UCSC'ye bağlanamadığı için veri, Claude tarafından bilgisayardaki tarayıcı üzerinden UCSC REST API'den okundu ve TSS listesine çevrildi. Tarayıcıda hesaplanan SHA-256 değeri, aktarılan listeyle karşılaştırılarak doğrulandı. Kaynak, tarih ve kontrol değerleri `data/ham/TSS_INDIRME_BILGISI.json` dosyasında.
+- **Elle yapılan:** Özel iz UCSC Genome Browser'a elle yüklendi ve ekran görüntüsü elle alındı; görüntü yalnızca kırpıldı.

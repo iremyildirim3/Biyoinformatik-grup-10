@@ -1,0 +1,7 @@
+yontem,aciklama,ada,tss_ada_icinde_orani,rastgele_ortalama,rastgele_sd,kat_zenginlesme,p_empirik,tss_1kb_icindeki_ada_orani,medyan_tss_uzakligi_bp
+kural_maskesiz,"Kural tabanlı, maskesiz",4336,0.487,0.0389,0.0087,12.51,0.001,0.0796,18231.0
+kural_maskeli,"Kural tabanlı, maskeli",1723,0.3518,0.0164,0.0057,21.51,0.001,0.2142,10691.0
+hmm_basit,"HMM, basit",3953,0.5945,0.0713,0.0125,8.33,0.001,0.0989,15391.0
+hmm_dinukleotit,"HMM, dinükleotit",4158,0.5806,0.0636,0.0117,9.13,0.001,0.0931,15831.0
+hmm_dinukleotit_filtreli,"HMM, dinükleotit + filtre (≥200 bp, o/e > 0,6)",839,0.4159,0.0143,0.0059,29.12,0.001,0.2265,13517.0
+ucsc,UCSC adaları,446,0.3657,0.0085,0.0044,42.89,0.001,0.3812,5601.5

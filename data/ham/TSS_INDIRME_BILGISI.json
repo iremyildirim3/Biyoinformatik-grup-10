@@ -1,0 +1,17 @@
+{
+  "kaynak": "UCSC REST API",
+  "url": "https://api.genome.ucsc.edu/getData/track?genome=hg38;track=ncbiRefSeqCurated;chrom=chr21",
+  "iz": "ncbiRefSeqCurated (NCBI RefSeq, yalnız NM_/NR_ kayıtları)",
+  "genom": "hg38",
+  "kromozom": "chr21",
+  "ucsc_veri_tarihi": "2025-08-13T08:30:40",
+  "indirme_tarihi": "2026-12-22T10:40:36Z",
+  "transkript_sayisi": 1078,
+  "ham_json_sha256": "a9988b2faefb3d3c64ee1b6458a97e5b657fffa25116aeed19c40788c1b1e67b",
+  "ham_json_karakter": 523766,
+  "turetilen_dosya": "data/islenmis/chr21_TSS.bed",
+  "turetilen_satir": 577,
+  "turetilen_gen": 428,
+  "turetilen_md5": "cb5a104c2692fc73504a54df4a296c5c",
+  "not": "TSS = + iplikte txStart, - iplikte txEnd-1; aynı konum ve iplikteki transkriptler tek satır (skor = transkript sayısı). Ham JSON tarayıcıda okundu ve depoya konmadı; yeniden indirmek için: python scripts/degerlendirme_uyeE.py --adim tss --tss-dosya indir"
+}
