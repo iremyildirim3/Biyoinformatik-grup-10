@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | `data/ham/chr21.fa.gz` | https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr21.fa.gz | UCSC hg38 (GRCh38) | 2026-12-05 18:35 | `184df2bd9b812b6e6b6da16c6021369e` |
 
-Colab ortamı sıfırlandığında dosya yeniden indirilir; her seferinde MD5 ilk indirmeyle karşılaştırılır (son yeniden indirme: 2026-12-06 09:03 UTC, MD5 aynı).
+Colab ortamı sıfırlandığında dosya yeniden indirilir; her seferinde MD5 ilk indirmeyle karşılaştırılır (son yeniden indirme: 2026-12-21 16:39, MD5 aynı).
 
 Ham dosya değiştirilmez (salt okunur). Küçük harfler UCSC yumuşak maskesidir (RepeatMasker/TRF tekrarları).
 
@@ -18,6 +18,7 @@ Ham dosya değiştirilmez (salt okunur). Küçük harfler UCSC yumuşak maskesid
 |---|---|---|
 | `data/islenmis/chr21_N_bolgeleri.bed` | 52 | N koşuları (sentromer, boşluklar). Sonraki analizlerde dışarıda bırakılır. |
 | `data/islenmis/chr21_bolgeler_5.bed` | 5 | Üyelere dağıtılan 5 bölge (N dışı baz sayısına göre eşit). |
+| `data/islenmis/chr21_N_disi_bolgeler.bed` | 50 | N koşularının tümleyeni: N içermeyen aralıklar (karıştırma testinde ve bağımsız kontrolde kullanılır). |
 | `data/islenmis/chr21_bolge{1-5}_Uye{A-E}.fa.gz` | – | Bölge dizileri; başlıkta genom koordinatı. Pencere konumuna bölge `start` değeri eklenerek genom koordinatına geçilir. |
 | `results/hazirlik/chr21_bilesim_ozeti.csv` | – | Tüm kromozom baz sayıları, GC%, CpG o/e. |
 | `results/hazirlik/chr21_bolge_ozeti.csv` | 5 | Bölge bazında aynı özet. |
@@ -63,6 +64,18 @@ Koordinatlar 0 tabanlı, yarı açıktır. UCSC bu adaları tekrarları maskelen
 | `results/hazirlik/bolge2_UyeB_kayan_pencere_200_50.tsv.gz` | 160,351 | Üye B bölgesinde 200 bp / 50 bp kayan pencere; sütunlar Bölge 1 tablosuyla aynı. Bölgede N yok. |
 | `results/hazirlik/sekil7_bolge2_UyeB_kayan_pencere.png` | – | Üye B bölgesi boyunca GC% ve CpG o/e izi; UCSC adaları. |
 | `results/hazirlik/sekil8_bolge2_UyeB_bilinen_adalar.png` | – | Üye B bölgesindeki bilinen UCSC adalarının ±3 kb çevresi. |
+| `results/hazirlik/bolge3_UyeC_QC.csv` | 10 | Üye C bölgesinin QC özeti (11f). |
+| `results/hazirlik/bolge3_UyeC_kayan_pencere_200_50.tsv.gz` | 160,351 | Üye C bölgesinde 200 bp / 50 bp kayan pencere; sütunlar Bölge 1 tablosuyla aynı. |
+| `results/hazirlik/sekil7_bolge3_UyeC_kayan_pencere.png` | – | Üye C bölgesi boyunca GC% ve CpG o/e izi; UCSC adaları. |
+| `results/hazirlik/sekil8_bolge3_UyeC_bilinen_adalar.png` | – | Üye C bölgesindeki bilinen UCSC adalarının ±3 kb çevresi. |
+| `results/hazirlik/bolge4_UyeD_QC.csv` | 10 | Üye D bölgesinin QC özeti (11f). |
+| `results/hazirlik/bolge4_UyeD_kayan_pencere_200_50.tsv.gz` | 160,352 | Üye D bölgesinde 200 bp / 50 bp kayan pencere; sütunlar Bölge 1 tablosuyla aynı. |
+| `results/hazirlik/sekil7_bolge4_UyeD_kayan_pencere.png` | – | Üye D bölgesi boyunca GC% ve CpG o/e izi; UCSC adaları. |
+| `results/hazirlik/sekil8_bolge4_UyeD_bilinen_adalar.png` | – | Üye D bölgesindeki bilinen UCSC adalarının ±3 kb çevresi. |
+| `results/hazirlik/bolge5_UyeE_QC.csv` | 10 | Üye E bölgesinin QC özeti (11f). |
+| `results/hazirlik/bolge5_UyeE_kayan_pencere_200_50.tsv.gz` | 161,554 | Üye E bölgesinde 200 bp / 50 bp kayan pencere; sütunlar Bölge 1 tablosuyla aynı. |
+| `results/hazirlik/sekil7_bolge5_UyeE_kayan_pencere.png` | – | Üye E bölgesi boyunca GC% ve CpG o/e izi; UCSC adaları. |
+| `results/hazirlik/sekil8_bolge5_UyeE_bilinen_adalar.png` | – | Üye E bölgesindeki bilinen UCSC adalarının ±3 kb çevresi. |
 
 **Çapraz kontrol:** Adaların %76,5'inde CpG sayısı UCSC ile birebir aynıdır; adaların %100,0'inde bizim sayımız UCSC'ninkine eşit ya da ondan büyüktür. Fark, UCSC'nin tekrar bölgelerini maskeleyerek saymasından kaynaklanır.
 
@@ -75,3 +88,23 @@ Her üyenin ürettiği dosyalar kendi veri sözlüğünde anlatılır:
 | B – Eylem Alkın | [belgeler/uyeB/VERI_SOZLUGU_uyeB.md](belgeler/uyeB/VERI_SOZLUGU_uyeB.md) | `results/kural_tabanli_adalar.bed` |
 | C – Nida Koşmat | [belgeler/uyeC/VERI_SOZLUGU_uyeC.md](belgeler/uyeC/VERI_SOZLUGU_uyeC.md) | `results/uyeC/hmm_parametreleri.json` |
 | D – Rumeysa Şimşek | [belgeler/uyeD/VERI_SOZLUGU_uyeD.md](belgeler/uyeD/VERI_SOZLUGU_uyeD.md) | `results/hmm_adalari_basit.bed`, `results/hmm_adalari_gelismis.bed` |
+| E – Seren Özkan | [belgeler/uyeE/VERI_SOZLUGU_UyeE.md](belgeler/uyeE/VERI_SOZLUGU_UyeE.md) | `results/uyeE/degerlendirme_tablosu.csv` |
+
+Üye E'nin şekilleri: `results/uyeE/sekil_degerlendirme.png` (yöntemlerin UCSC ile karşılaştırması), `results/uyeE/sekil_tss.png` (TSS–ada örtüşmesi ve TSS'ye uzaklık), `results/uyeE/sekil_ucsc_genom_tarayici.png` (UCSC Genome Browser görüntüsü), `results/uyeE/sekil_uzunluk_dagilimi.png` (ada uzunluğu dağılımları).
+
+## Bonus analizler
+
+| Dosya | Açıklama |
+|---|---|
+| `results/bonus/baum_welch/parametreler.json` | UCSC'den sayılan parametreler ve beş Baum–Welch koşusunun öğrendiği parametreler (`scripts/baum_welch_bonus.py`). |
+| `results/bonus/baum_welch/iterasyonlar_<model>_<başlangıç>.csv` | Her iterasyonda log-olabilirlik ve seçili parametreler. |
+| `results/bonus/baum_welch/bw_<model>_<başlangıç>.bed.gz` | Öğrenilen parametrelerle Viterbi'nin bulduğu adalar (BED, gzip). |
+| `results/bonus/baum_welch/karsilastirma.csv` | Koşuların UCSC ile karşılaştırması ve TSS zenginleşmesi. |
+| `results/bonus/baum_welch/sekil_log_olabilirlik.png` | İterasyonlar boyunca log-olabilirlik. |
+| `results/bonus/baum_welch/ozet.json` | Çalıştırma tarihi, doğrulama sonuçları ve yazılım sürümleri. |
+| `results/bonus/fare_mm39/sonuclar.json` | Fare ortolog bölgesi ve hg38 chr21 için bütün sonuçlar (`scripts/fare_mm39_tarayici.js`). |
+| `results/bonus/fare_mm39/karsilastirma.csv` | İnsan ve fare sonuçlarının özet tablosu (raporda Tablo 4). |
+
+`<model>`: `basit` ya da `dinukleotit`; `<başlangıç>`: `etiketsiz`, `ucsc` ya da `gecis_sabit`.
+
+Beş koşu: `basit_etiketsiz`, `basit_ucsc`, `dinukleotit_etiketsiz`, `dinukleotit_ucsc`, `dinukleotit_gecis_sabit`. Dosyalar: `iterasyonlar_basit_etiketsiz.csv`, `iterasyonlar_basit_ucsc.csv`, `iterasyonlar_dinukleotit_etiketsiz.csv`, `iterasyonlar_dinukleotit_ucsc.csv`, `iterasyonlar_dinukleotit_gecis_sabit.csv`; `bw_basit_etiketsiz.bed.gz`, `bw_basit_ucsc.bed.gz`, `bw_dinukleotit_etiketsiz.bed.gz`, `bw_dinukleotit_ucsc.bed.gz`, `bw_dinukleotit_gecis_sabit.bed.gz`.
