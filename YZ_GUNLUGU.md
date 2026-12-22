@@ -109,6 +109,12 @@
 - **Sonuç:** `results/hazirlik/bolge3_UyeC_QC.csv`, `bolge3_UyeC_kayan_pencere_200_50.tsv.gz` ve Şekil 7–8. 160.351 pencere, hepsi N içermiyor. Eşiği geçen 1.553 pencere (%0,97); bunların %19,4'ü bir UCSC adasıyla örtüşüyor ve bölgedeki 19 UCSC adasını içeren pencerelerin %82,2'si eşiği geçiyor. Bölgenin GC oranı %36,97, CpG o/e 0,210.
 - **Doğrulama:** Hücrenin kendi kontrolü (rastgele pencerelerin ayrı bir hesapla karşılaştırılması) geçti. GC, o/e ve ada sayısı raporun Tablo 1'iyle aynı. Eşiği geçen pencere sayısı (1.553), Üye B'nin tüm kromozom taramasında bölge 3 için bulduğu aday pencere sayısıyla aynı.
 
+## 2026-12-22 – Bölge 4 QC ve kayan pencere (Üye D)
+- **Amaç:** Ödevdeki "her üye kendi bölgesinde QC ve kayan pencere analizi yapar" maddesi.
+- **İstem:** Claude'dan veri hazırlığı defterindeki 11f hücresini `UYE = "UyeD"` ile çalıştırması istendi. Hücrenin kodu değiştirilmedi.
+- **Sonuç:** `results/hazirlik/bolge4_UyeD_QC.csv`, `bolge4_UyeD_kayan_pencere_200_50.tsv.gz` ve Şekil 7–8. 160.352 pencere, 160.342'si N içermiyor (bölgede 2 N koşusu, 30 baz). Eşiği geçen 3.278 pencere (%2,04); bunların %44,0'ü bir UCSC adasıyla örtüşüyor ve bölgedeki 67 UCSC adasını içeren pencerelerin %83,4'ü eşiği geçiyor. Bölgenin GC oranı %42,97, CpG o/e 0,256.
+- **Doğrulama:** Hücrenin kendi kontrolü (rastgele pencerelerin ayrı bir hesapla karşılaştırılması) geçti. GC, o/e ve ada sayısı raporun Tablo 1'iyle aynı. Eşiği geçen pencere sayısı (3.278), Üye B'nin tüm kromozom taramasında bölge 4 için bulduğu aday pencere sayısıyla aynı.
+
 ## 2026-12-22 – Bonus analizler: Baum–Welch ve fare (mm39) ortolog bölgesi (Üye A)
 - **Araç:** Claude (Anthropic)
 - **Amaç:** Ödevdeki iki isteğe bağlı maddeyi yapmak: HMM parametrelerini Baum–Welch ile etiketsiz diziden öğrenmek ve aynı analizi farenin kromozom 21 karşılığı olan bölgede tekrarlamak.
