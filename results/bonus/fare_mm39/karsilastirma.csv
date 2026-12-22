@@ -1,0 +1,11 @@
+tur,yontem,ada,kat_ucsc,ucsc_yak,F1,jaccard,klasik,tss_kat
+insan,kural_maskesiz,4336,9.7,439/446,0.3418,0.2061,3751.0,12.62
+insan,kural_maskeli,1723,3.9,434/446,0.5777,0.4062,1526.0,21.79
+insan,hmm_basit,3953,8.9,436/446,0.1994,0.1107,481.0,8.43
+insan,hmm_dinukleotit,4158,9.3,445/446,0.2273,0.1282,839.0,9.14
+insan,ucsc,446,,,,,,41.44
+fare,kural_maskesiz,1590,10.7,148/148,0.3041,0.1793,1370.0,21.75
+fare,kural_maskeli,947,6.4,148/148,0.4319,0.2754,834.0,32.34
+fare,hmm_basit,1407,9.5,142/148,0.2458,0.1401,181.0,20.04
+fare,hmm_dinukleotit,1047,7.1,146/148,0.3795,0.2342,252.0,30.1
+fare,ucsc,148,,,,,,96.6

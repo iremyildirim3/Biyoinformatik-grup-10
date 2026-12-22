@@ -1,0 +1,11 @@
+{
+ "tarih": "2026-12-22 17:09",
+ "toplam_sure_sn": 153.0,
+ "dogrulama_kaba_kuvvet_en_buyuk_fark": 4.085620730620576e-14,
+ "dogrulama_uyeD_ile_ayni": true,
+ "karistirma": 1000,
+ "tohum": 21,
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "python": "3.13.18"
+}
